@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vectra-sdk"
+version = "0.1.0a0"
+description = "An experimental recurrent neural architecture exploring local learning, adaptive topology, and protected associative memory without global backpropagation."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Gudex", email = "help@gudex.ru"}]
+dependencies = ["numpy>=1.26"]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://labs.gudex.ru"
+Repository = "https://github.com/Gudex-Labs/VECTRA"
+Documentation = "https://github.com/Gudex-Labs/VECTRA/tree/main/docs/en"
+Issues = "https://github.com/Gudex-Labs/VECTRA/issues"
+
+[project.optional-dependencies]
+torch = ["torch>=2.7.1"]
+research = ["torch>=2.7.1"]
+
+[project.scripts]
+vectra = "vectra.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.18)
+project(vectra_avx2 LANGUAGES CXX)
+add_library(vectra_avx2_cpu SHARED dispatch.cpp avx2.cpp)
+target_compile_features(vectra_avx2_cpu PRIVATE cxx_std_17)
+# Keep feature detection in a baseline translation unit. Do not enable LTO.
+set_target_properties(vectra_avx2_cpu PROPERTIES INTERPROCEDURAL_OPTIMIZATION FALSE)
+if(MSVC)
+  target_compile_options(vectra_avx2_cpu PRIVATE /O2 /fp:strict)
+  set_source_files_properties(avx2.cpp PROPERTIES COMPILE_OPTIONS /arch:AVX2)
+else()
+  target_compile_options(vectra_avx2_cpu PRIVATE -O3 -ffp-contract=off -fno-fast-math)
+  set_source_files_properties(avx2.cpp PROPERTIES COMPILE_OPTIONS -mavx2)
+endif()

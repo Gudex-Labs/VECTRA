@@ -1,0 +1,108 @@
+name: SDK checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      torch_cpu:
+        description: Also run the optional PyTorch CPU suite
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  numpy:
+    name: NumPy / ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2022]
+        python: ["3.11", "3.14"]
+        include:
+          - python: "3.11"
+            numpy: "numpy==1.26.4"
+          - python: "3.14"
+            numpy: "numpy"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install the base package
+        shell: bash
+        run: |
+          python -m pip install . "${{ matrix.numpy }}"
+          python -m pip check
+          python -c "import importlib.util; import vectra; assert importlib.util.find_spec('torch') is None"
+          vectra smoke --profile debug
+      - name: Run tests and examples
+        shell: bash
+        run: |
+          python -B scripts/check_release.py --torch-device none
+          python -B examples/quickstart.py
+          python -B examples/apmu.py
+          python -B examples/tiny_byte_training.py
+          python -B examples/benchmark.py
+
+  native:
+    name: CPU libraries / ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2022]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - run: python -m pip install .
+      - if: runner.os == 'Windows'
+        run: python -B scripts/check_native.py --generator "Visual Studio 17 2022"
+      - if: runner.os == 'Linux'
+        run: python -B scripts/check_native.py
+
+  package:
+    name: Source and wheel distributions
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.14"
+      - name: Build from source distribution and install the wheel
+        run: |
+          python -m pip install build
+          python -m build
+          python -m pip install dist/*.whl
+          python -m pip check
+          python -c "import importlib.metadata; import vectra; assert importlib.metadata.version('vectra-sdk') == vectra.__version__"
+          vectra smoke --profile debug
+
+  torch-cpu:
+    name: Optional Torch CPU
+    if: github.event_name == 'workflow_dispatch' && inputs.torch_cpu
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Install CPU Torch and the SDK
+        run: |
+          python -m pip install "torch>=2.7.1" --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install '.[torch]'
+          python -m pip check
+      - run: python -B scripts/check_release.py --torch-device cpu

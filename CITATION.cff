@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software in research, cite it as below."
+title: "VECTRA Research SDK"
+type: software
+authors:
+  - family-names: Gudex
+version: "0.1.0-alpha"
+url: "https://labs.gudex.ru"
+repository-code: "https://github.com/Gudex-Labs/VECTRA"
+abstract: "An experimental recurrent neural architecture exploring local learning, adaptive topology, and protected associative memory without global backpropagation."
+keywords:
+  - recurrent neural networks
+  - local learning
+  - associative memory
+  - byte prediction

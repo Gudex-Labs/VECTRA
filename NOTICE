@@ -1,0 +1,6 @@
+VECTRA Research SDK
+Copyright 2026 Gudex
+
+VECTRA uses separately installed components: NumPy, optional PyTorch,
+CPython with SQLite, and optional native build tools and runtimes.
+See THIRD_PARTY_NOTICES.md for upstream notices.

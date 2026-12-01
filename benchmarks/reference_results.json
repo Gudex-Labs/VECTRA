@@ -1,0 +1,336 @@
+{
+  "scope": "Historical aggregates transcribed from local reports. See docs/BENCHMARKS.md.",
+  "nano_literary": {
+    "complete": true,
+    "train_tokens": 1000000,
+    "total_steps": 31250,
+    "final": {
+      "loss": 1.5870452840826217,
+      "perplexity": 4.889281127959027,
+      "accuracy": 0.4744873046875,
+      "tokens": 8192,
+      "bits_per_byte": 2.2896223610122144
+    },
+    "baseline": {
+      "unigram": {
+        "loss": 2.8560713699023763,
+        "perplexity": 17.393061631793525,
+        "accuracy": 0.3128662109375,
+        "tokens": 8192,
+        "bits_per_byte": 4.120440001783106
+      },
+      "bigram": {
+        "loss": 1.7500782742695065,
+        "perplexity": 5.755053130955781,
+        "accuracy": 0.4163818359375,
+        "tokens": 8192,
+        "bits_per_byte": 2.524829247456132
+      }
+    },
+    "segment_wall_seconds": 723.0156830999913
+  },
+  "capacity": {
+    "full": {
+      "counts": {
+        "trainable": 103181572,
+        "feedback": 679728,
+        "fixed": 55588,
+        "semantic_state": 2340
+      },
+      "commits": 3,
+      "peak_rss_bytes": 1299693568,
+      "checkpoint_roundtrip": true,
+      "tokens_per_second": 23.36317134802125
+    },
+    "nano_like": {
+      "counts": {
+        "trainable": 172506500,
+        "feedback": 466992,
+        "fixed": 2340,
+        "semantic_state": 0
+      },
+      "commits": 3,
+      "peak_rss_bytes": 2131746816,
+      "checkpoint_roundtrip": true,
+      "tokens_per_second": 17.023447689012002
+    }
+  },
+  "paired_cpu": {
+    "fused_13m": {
+      "threads": 4,
+      "steps": 12,
+      "warmup": 2,
+      "repeats": 2,
+      "median_tokens_per_second": {
+        "reference": 172.25676262431068,
+        "compiled": 187.61394865940457
+      },
+      "speedup": 1.0891528773740378,
+      "batch": 32
+    },
+    "fused_103m": {
+      "threads": 4,
+      "steps": 12,
+      "warmup": 2,
+      "repeats": 2,
+      "median_tokens_per_second": {
+        "reference": 24.534118583217,
+        "compiled": 31.293662355587095
+      },
+      "speedup": 1.2755160634543472,
+      "batch": 32
+    },
+    "recurrent_13m": {
+      "threads": 4,
+      "steps": 12,
+      "warmup": 2,
+      "repeats": 2,
+      "median_tokens_per_second": {
+        "reference": 183.6681514997011,
+        "compiled": 187.91874333939177
+      },
+      "speedup": 1.0231427811789,
+      "batch": 32
+    },
+    "recurrent_103m": {
+      "threads": 4,
+      "steps": 12,
+      "warmup": 2,
+      "repeats": 2,
+      "median_tokens_per_second": {
+        "reference": 29.991982741775058,
+        "compiled": 30.582689846140447
+      },
+      "speedup": 1.019695500275899,
+      "batch": 32
+    },
+    "avx2_13m": {
+      "threads": 4,
+      "steps": 12,
+      "warmup": 2,
+      "repeats": 3,
+      "median_tokens_per_second": {
+        "reference": 168.375192547458,
+        "compiled": 178.81019972451188
+      },
+      "speedup": 1.0619747304764784,
+      "batch": 32
+    },
+    "avx2_103m": {
+      "threads": 4,
+      "steps": 12,
+      "warmup": 2,
+      "repeats": 3,
+      "median_tokens_per_second": {
+        "reference": 29.69224728000434,
+        "compiled": 33.47343651823193
+      },
+      "speedup": 1.1273460106461513,
+      "batch": 32
+    }
+  },
+  "streaming_trace": {
+    "numpy": "2.5.4",
+    "width": 128,
+    "batch": 16,
+    "repeats": 5,
+    "commits": 0,
+    "measurement": "logical unique live traced arrays at block return; excludes scratch, allocator, state, parameters and proposal",
+    "results": [
+      {
+        "layers": 2,
+        "runtime_state_bytes": 16384,
+        "buffered": {
+          "peak_live_trace_array_bytes": 50048,
+          "proposal_parameter_bytes": 376112
+        },
+        "streaming": {
+          "peak_live_trace_array_bytes": 33216,
+          "proposal_parameter_bytes": 376112
+        },
+        "trace_reduction": 0.3363171355498721
+      },
+      {
+        "layers": 6,
+        "runtime_state_bytes": 49152,
+        "buffered": {
+          "peak_live_trace_array_bytes": 150144,
+          "proposal_parameter_bytes": 593776
+        },
+        "streaming": {
+          "peak_live_trace_array_bytes": 33216,
+          "proposal_parameter_bytes": 593776
+        },
+        "trace_reduction": 0.7787723785166241
+      },
+      {
+        "layers": 12,
+        "runtime_state_bytes": 98304,
+        "buffered": {
+          "peak_live_trace_array_bytes": 300288,
+          "proposal_parameter_bytes": 920272
+        },
+        "streaming": {
+          "peak_live_trace_array_bytes": 33216,
+          "proposal_parameter_bytes": 920272
+        },
+        "trace_reduction": 0.889386189258312
+      },
+      {
+        "layers": 24,
+        "runtime_state_bytes": 196608,
+        "buffered": {
+          "peak_live_trace_array_bytes": 600576,
+          "proposal_parameter_bytes": 1573264
+        },
+        "streaming": {
+          "peak_live_trace_array_bytes": 33216,
+          "proposal_parameter_bytes": 1573264
+        },
+        "trace_reduction": 0.944693094629156
+      }
+    ]
+  },
+  "semantic_short": {
+    "config": {
+      "steps": 160,
+      "eval_steps": 48,
+      "batch": 16,
+      "width": 32,
+      "layers": 3,
+      "seeds": [
+        3801,
+        3802,
+        3803
+      ],
+      "out": "results_semantic.json"
+    },
+    "aggregate": {
+      "cycle": {
+        "binary": {
+          "initial_loss": 5.593189107047187,
+          "loss": 5.1298400991492805,
+          "accuracy": 0.10199652777777779,
+          "unigram_loss": 2.8642527618330758
+        },
+        "zero-tail": {
+          "initial_loss": 5.577864335642921,
+          "loss": 5.183142830928166,
+          "accuracy": 0.0759548611111111,
+          "unigram_loss": 2.8642527618330758
+        },
+        "binary_context_ema": {
+          "initial_loss": 5.577864335642921,
+          "loss": 5.183234731356303,
+          "accuracy": 0.07552083333333333,
+          "unigram_loss": 2.8642527618330758
+        },
+        "adaptive_semantic": {
+          "initial_loss": 5.577864335642921,
+          "loss": 5.184036221769122,
+          "accuracy": 0.08116319444444443,
+          "unigram_loss": 2.8642527618330758
+        }
+      },
+      "delay": {
+        "binary": {
+          "initial_loss": 5.582976390918096,
+          "loss": 5.24163555767801,
+          "accuracy": 0.05164930555555555,
+          "unigram_loss": 2.877335636773769
+        },
+        "zero-tail": {
+          "initial_loss": 5.573617140452067,
+          "loss": 5.263328065474828,
+          "accuracy": 0.053385416666666664,
+          "unigram_loss": 2.877335636773769
+        },
+        "binary_context_ema": {
+          "initial_loss": 5.573617140452067,
+          "loss": 5.261939409706328,
+          "accuracy": 0.05555555555555555,
+          "unigram_loss": 2.877335636773769
+        },
+        "adaptive_semantic": {
+          "initial_loss": 5.573617140452067,
+          "loss": 5.2621868054072065,
+          "accuracy": 0.05555555555555555,
+          "unigram_loss": 2.877335636773769
+        }
+      }
+    }
+  },
+  "semantic_extended": {
+    "config": {
+      "steps": 600,
+      "eval_steps": 128,
+      "batch": 32,
+      "width": 48,
+      "layers": 6,
+      "seeds": [
+        3801,
+        3802,
+        3803
+      ],
+      "out": "results_semantic_extended.json"
+    },
+    "aggregate": {
+      "cycle": {
+        "binary": {
+          "initial_loss": 5.611573321123918,
+          "loss": 2.583388208101193,
+          "accuracy": 0.251708984375,
+          "unigram_loss": 2.7852654252359454
+        },
+        "zero-tail": {
+          "initial_loss": 5.581936091184616,
+          "loss": 2.785671751946211,
+          "accuracy": 0.24837239583333334,
+          "unigram_loss": 2.7852654252359454
+        },
+        "binary_context_ema": {
+          "initial_loss": 5.581936091184616,
+          "loss": 2.7485517157862582,
+          "accuracy": 0.24446614583333334,
+          "unigram_loss": 2.7852654252359454
+        },
+        "adaptive_semantic": {
+          "initial_loss": 5.581936091184616,
+          "loss": 2.7617479221274457,
+          "accuracy": 0.24617513020833334,
+          "unigram_loss": 2.7852654252359454
+        }
+      },
+      "delay": {
+        "binary": {
+          "initial_loss": 5.591164403905471,
+          "loss": 3.869598730156819,
+          "accuracy": 0.06526692708333333,
+          "unigram_loss": 2.795066881191674
+        },
+        "zero-tail": {
+          "initial_loss": 5.60183867936333,
+          "loss": 4.02074101070563,
+          "accuracy": 0.06486002604166667,
+          "unigram_loss": 2.795066881191674
+        },
+        "binary_context_ema": {
+          "initial_loss": 5.60183867936333,
+          "loss": 4.0115108986695605,
+          "accuracy": 0.06396484375,
+          "unigram_loss": 2.795066881191674
+        },
+        "adaptive_semantic": {
+          "initial_loss": 5.60183867936333,
+          "loss": 4.003437218566735,
+          "accuracy": 0.06673177083333333,
+          "unigram_loss": 2.795066881191674
+        }
+      }
+    }
+  },
+  "centroid_probe_mean_mse": {
+    "binary_context_ema": 0.013486095704138279,
+    "adaptive_semantic": 0.0016922057839110494
+  }
+}
