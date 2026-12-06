@@ -1,0 +1,14 @@
+{
+  "language": "ru",
+  "source": "ChatGPT authored text; no teacher probability claims",
+  "previous_russian_records": 64,
+  "train": {
+    "records": 178,
+    "answer_transitions": 29468
+  },
+  "val": {
+    "records": 28,
+    "answer_transitions": 4351
+  },
+  "sha256": "cff7faa00979364ed89a223939acf6079e0527d5f5a14e07d7257b2c87789157"
+}

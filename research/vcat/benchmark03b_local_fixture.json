@@ -1,0 +1,132 @@
+{
+  "device": "CPU",
+  "source": "standalone Nano-shaped fixture",
+  "records": 32,
+  "threads": 4,
+  "alpha": 0,
+  "results": [
+    {
+      "batch": 8,
+      "packed": {
+        "bytes": 2048,
+        "ce_nats": 3.6431912812695373,
+        "perplexity": 38.213592665856176,
+        "accuracy": 0.2978515625,
+        "soft_boundaries": 0,
+        "seconds": 1.3389514549999149,
+        "bytes_per_second": 1529.5550800982028,
+        "engine": "packed-torch-0.2",
+        "runtime_batch": 8,
+        "updates": 332,
+        "seconds_median": 1.4431723524999143,
+        "bytes_per_second_median": 1419.0959218782025,
+        "times_seconds": [
+          1.5473932499999137,
+          1.3389514549999149
+        ]
+      },
+      "native": {
+        "bytes": 2048,
+        "ce_nats": 3.643191266186477,
+        "perplexity": 38.21359208947827,
+        "accuracy": 0.2978515625,
+        "soft_boundaries": 0,
+        "seconds": 0.40655456700005743,
+        "bytes_per_second": 5037.454172786874,
+        "engine": "native-cpu-0.3b-avx2",
+        "runtime_batch": 8,
+        "updates": 332,
+        "seconds_median": 0.4171658334998938,
+        "bytes_per_second_median": 4909.318634313617,
+        "times_seconds": [
+          0.4277770999997301,
+          0.40655456700005743
+        ]
+      },
+      "max_parameter_abs_difference": 4.76837158203125e-07,
+      "speedup": 3.459469200514672
+    },
+    {
+      "batch": 16,
+      "packed": {
+        "bytes": 2048,
+        "ce_nats": 4.223348104394972,
+        "perplexity": 68.26164924407779,
+        "accuracy": 0.27294921875,
+        "soft_boundaries": 0,
+        "seconds": 0.9095735969995076,
+        "bytes_per_second": 2251.604495508579,
+        "engine": "packed-torch-0.2",
+        "runtime_batch": 16,
+        "updates": 174,
+        "seconds_median": 0.8802844144993287,
+        "bytes_per_second_median": 2326.5207997176935,
+        "times_seconds": [
+          0.8509952319991498,
+          0.9095735969995076
+        ]
+      },
+      "native": {
+        "bytes": 2048,
+        "ce_nats": 4.2233480774157215,
+        "perplexity": 68.26164740242965,
+        "accuracy": 0.27294921875,
+        "soft_boundaries": 0,
+        "seconds": 0.2580762030002006,
+        "bytes_per_second": 7935.640621612865,
+        "engine": "native-cpu-0.3b-avx2",
+        "runtime_batch": 16,
+        "updates": 174,
+        "seconds_median": 0.25732365650037536,
+        "bytes_per_second_median": 7958.84850951126,
+        "times_seconds": [
+          0.2565711100005501,
+          0.2580762030002006
+        ]
+      },
+      "max_parameter_abs_difference": 2.384185791015625e-07,
+      "speedup": 3.4209229981855347
+    },
+    {
+      "batch": 32,
+      "packed": {
+        "bytes": 2048,
+        "ce_nats": 4.909134180750698,
+        "perplexity": 135.52202601840344,
+        "accuracy": 0.2431640625,
+        "soft_boundaries": 0,
+        "seconds": 0.619853991999662,
+        "bytes_per_second": 3304.0038887111286,
+        "engine": "packed-torch-0.2",
+        "runtime_batch": 32,
+        "updates": 92,
+        "seconds_median": 0.6454529229999935,
+        "bytes_per_second_median": 3172.9657222421793,
+        "times_seconds": [
+          0.671051854000325,
+          0.619853991999662
+        ]
+      },
+      "native": {
+        "bytes": 2048,
+        "ce_nats": 4.909134162357077,
+        "perplexity": 135.52202352566272,
+        "accuracy": 0.2431640625,
+        "soft_boundaries": 0,
+        "seconds": 0.20556403899990983,
+        "bytes_per_second": 9962.832069090151,
+        "engine": "native-cpu-0.3b-avx2",
+        "runtime_batch": 32,
+        "updates": 92,
+        "seconds_median": 0.2039986569998291,
+        "bytes_per_second_median": 10039.281778221293,
+        "times_seconds": [
+          0.2024332749997484,
+          0.20556403899990983
+        ]
+      },
+      "max_parameter_abs_difference": 1.7881393432617188e-07,
+      "speedup": 3.1640057463737823
+    }
+  ]
+}

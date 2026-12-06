@@ -1,0 +1,25 @@
+test_multistep_math (test_fast.PackedTests.test_multistep_math) ... ok
+test_nonfinite_rejected (test_fast.PackedTests.test_nonfinite_rejected) ... ok
+test_unsupported_rejected (test_fast.PackedTests.test_unsupported_rejected) ... ok
+test_validation_no_updates (test_fast.PackedTests.test_validation_no_updates) ... ok
+test_cpu (test_fast.SDKParity.test_cpu) ... skipped 'Original SDK not installed'
+test_cuda (test_fast.SDKParity.test_cuda) ... skipped 'Original SDK not installed'
+test_alignment_unicode (test_vcat.VCATTests.test_alignment_unicode) ... ok
+test_batch_masks (test_vcat.VCATTests.test_batch_masks) ... ok
+test_byte_map_roundtrip (test_vcat.VCATTests.test_byte_map_roundtrip) ... ok
+test_disjoint_prompts (test_vcat.VCATTests.test_disjoint_prompts) ... ok
+test_head_mixing (test_vcat.VCATTests.test_head_mixing) ... ok
+test_no_false_eos (test_vcat.VCATTests.test_no_false_eos) ... ok
+test_project (test_vcat.VCATTests.test_project) ... ok
+test_dataset (test_vcat03.PreviewTests.test_dataset) ... ok
+test_duration (test_vcat03.PreviewTests.test_duration) ... ok
+test_monitor (test_vcat03.PreviewTests.test_monitor) ... ok
+test_progress_matches_answer_bytes (test_vcat03.PreviewTests.test_progress_matches_answer_bytes) ... ok
+test_sparse_cpu (test_vcat03.PreviewTests.test_sparse_cpu) ... ok
+test_sparse_cuda (test_vcat03.PreviewTests.test_sparse_cuda) ... skipped 'CUDA unavailable'
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.149s
+
+OK (skipped=3)
+128 prompts, split by topic: /tmp/tmp9qbaap3e/p.jsonl

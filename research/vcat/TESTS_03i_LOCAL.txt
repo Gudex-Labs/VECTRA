@@ -1,0 +1,19 @@
+test_generation_batch (test_stable_grounding.StableTests.test_generation_batch) ... ok
+test_group_weights (test_stable_grounding.StableTests.test_group_weights) ... ok
+test_idf_control (test_stable_grounding.StableTests.test_idf_control) ... ok
+test_no_core (test_stable_grounding.StableTests.test_no_core) ... ok
+test_plan (test_stable_grounding.StableTests.test_plan) ... ok
+test_probes_disjoint (test_stable_grounding.StableTests.test_probes_disjoint) ... ok
+test_stable_features (test_stable_grounding.StableTests.test_stable_features) ... ok
+test_train_only (test_stable_grounding.StableTests.test_train_only) ... ok
+test_audit (test_grounding.GroundingTests.test_audit) ... ok
+test_batched_generation_parity (test_grounding.GroundingTests.test_batched_generation_parity) ... ok
+test_features (test_grounding.GroundingTests.test_features) ... ok
+test_fit_train_only (test_grounding.GroundingTests.test_fit_train_only) ... ok
+test_original_feature (test_grounding.GroundingTests.test_original_feature) ... ok
+test_recache (test_grounding.GroundingTests.test_recache) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.096s
+
+OK

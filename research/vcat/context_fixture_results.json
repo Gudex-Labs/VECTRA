@@ -1,0 +1,99 @@
+{
+  "source": "standalone Nano-shaped random arrays, native AVX2; not original SDK",
+  "core_epochs": 20,
+  "adapter_epochs": 100,
+  "best_epoch": 100,
+  "base": {
+    "records": 32,
+    "metrics": {
+      "correct": {
+        "first_byte_ce": 2.1314020678400993,
+        "full_vocab_accuracy": 0.125,
+        "restricted_accuracy": 0.125
+      },
+      "counterfactual": {
+        "first_byte_ce": 2.1456957794725895,
+        "full_vocab_accuracy": 0.125,
+        "restricted_accuracy": 0.125
+      },
+      "empty": {
+        "first_byte_ce": 2.132049858570099,
+        "full_vocab_accuracy": 0.125,
+        "restricted_accuracy": 0.125
+      }
+    },
+    "condition_gap": 0.014293711632490158,
+    "prediction_change": 0.0625,
+    "both_counterfactual_correct": 0.0
+  },
+  "memory": {
+    "records": 32,
+    "metrics": {
+      "correct": {
+        "first_byte_ce": 0.161868782248348,
+        "full_vocab_accuracy": 1.0,
+        "restricted_accuracy": 1.0
+      },
+      "counterfactual": {
+        "first_byte_ce": 3.92703340947628,
+        "full_vocab_accuracy": 0.0,
+        "restricted_accuracy": 0.0
+      },
+      "empty": {
+        "first_byte_ce": 2.132049858570099,
+        "full_vocab_accuracy": 0.125,
+        "restricted_accuracy": 0.125
+      }
+    },
+    "condition_gap": 3.765164627227932,
+    "prediction_change": 1.0,
+    "both_counterfactual_correct": 1.0
+  },
+  "parameters": 266240,
+  "stress_base": {
+    "records": 32,
+    "metrics": {
+      "correct": {
+        "first_byte_ce": 2.1659499146044254,
+        "full_vocab_accuracy": 0.0625,
+        "restricted_accuracy": 0.0625
+      },
+      "counterfactual": {
+        "first_byte_ce": 2.1131767630577087,
+        "full_vocab_accuracy": 0.1875,
+        "restricted_accuracy": 0.1875
+      },
+      "empty": {
+        "first_byte_ce": 2.132049858570099,
+        "full_vocab_accuracy": 0.125,
+        "restricted_accuracy": 0.125
+      }
+    },
+    "condition_gap": -0.05277315154671669,
+    "prediction_change": 0.375,
+    "both_counterfactual_correct": 0.0
+  },
+  "stress_memory": {
+    "records": 32,
+    "metrics": {
+      "correct": {
+        "first_byte_ce": 0.2603237498551607,
+        "full_vocab_accuracy": 1.0,
+        "restricted_accuracy": 1.0
+      },
+      "counterfactual": {
+        "first_byte_ce": 3.4653621688485146,
+        "full_vocab_accuracy": 0.0,
+        "restricted_accuracy": 0.0
+      },
+      "empty": {
+        "first_byte_ce": 2.132049858570099,
+        "full_vocab_accuracy": 0.125,
+        "restricted_accuracy": 0.125
+      }
+    },
+    "condition_gap": 3.205038418993354,
+    "prediction_change": 1.0,
+    "both_counterfactual_correct": 1.0
+  }
+}

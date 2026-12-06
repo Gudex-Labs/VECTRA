@@ -1,0 +1,1092 @@
+{
+  "format": "vcat-trace-core-0.3j",
+  "fixture": false,
+  "profile": "small",
+  "device": "cpu",
+  "seed": 42,
+  "vocab": 282,
+  "data_sha256": "7f3dec523a488121ee316ec0cabd075d76419ef37681f6c9f1492e15569fd8a2",
+  "tokenizer_sha256": "1388e60fb2c16bcb396f5a3098b2a58ab77d47119900b0015708175ee51b0133",
+  "split_audit": {
+    "train": {
+      "records": 80,
+      "answer_seen_in_train": 80
+    },
+    "val": {
+      "records": 16,
+      "answer_seen_in_train": 0
+    },
+    "test": {
+      "records": 16,
+      "answer_seen_in_train": 0
+    }
+  },
+  "selection": "max validation exact, then min BPB; test after all checkpoints fixed",
+  "results": {
+    "instant": {
+      "best_epoch": 10,
+      "validation_exact": 0.0,
+      "validation_bpb": 2.0068388956072303,
+      "params": 204062,
+      "trainable": 204058,
+      "test": {
+        "correct": {
+          "ce": 1.3963457345962524,
+          "bpb": 2.01450106666847,
+          "accuracy": 0.34375,
+          "first_accuracy": 0.25,
+          "targets": 64,
+          "reference_bytes_with_eos": 64,
+          "seconds": 0.06373220006935298,
+          "bytes_per_second": 1004.2019564734247
+        },
+        "shuffled": {
+          "ce": 1.3963457942008972,
+          "bpb": 2.0145011526597956,
+          "accuracy": 0.34375,
+          "first_accuracy": 0.25,
+          "targets": 64,
+          "reference_bytes_with_eos": 64,
+          "seconds": 0.05585599993355572,
+          "bytes_per_second": 1145.8034960636653
+        },
+        "conditioning_gap_bpb": 8.599132561570855e-08,
+        "generation": {
+          "exact": 0.0,
+          "eos": 1.0,
+          "valid_utf8": 1.0,
+          "samples": [
+            {
+              "prompt": "Repeat the code A E.",
+              "reference": "A E",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair A E exactly.",
+              "reference": "A E",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code E A.",
+              "reference": "E A",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair E A exactly.",
+              "reference": "E A",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code B E.",
+              "reference": "B E",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair B E exactly.",
+              "reference": "B E",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code E B.",
+              "reference": "E B",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair E B exactly.",
+              "reference": "E B",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code D H.",
+              "reference": "D H",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair D H exactly.",
+              "reference": "D H",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code H D.",
+              "reference": "H D",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair H D exactly.",
+              "reference": "H D",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code C D.",
+              "reference": "C D",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair C D exactly.",
+              "reference": "C D",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code D C.",
+              "reference": "D C",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair D C exactly.",
+              "reference": "D C",
+              "text": "E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 1,
+              "exact": false
+            }
+          ]
+        }
+      },
+      "unseen_answer_validation": {
+        "exact": 0.0,
+        "eos": 1.0,
+        "valid_utf8": 1.0,
+        "samples": [
+          {
+            "prompt": "Repeat the code C F.",
+            "reference": "C F",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair C F exactly.",
+            "reference": "C F",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code F C.",
+            "reference": "F C",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair F C exactly.",
+            "reference": "F C",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code B H.",
+            "reference": "B H",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair B H exactly.",
+            "reference": "B H",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code H B.",
+            "reference": "H B",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair H B exactly.",
+            "reference": "H B",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code A F.",
+            "reference": "A F",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair A F exactly.",
+            "reference": "A F",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code F A.",
+            "reference": "F A",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair F A exactly.",
+            "reference": "F A",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code D E.",
+            "reference": "D E",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair D E exactly.",
+            "reference": "D E",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code E D.",
+            "reference": "E D",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair E D exactly.",
+            "reference": "E D",
+            "text": "E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 1,
+            "exact": false
+          }
+        ]
+      },
+      "decays": [
+        0.8499999642372131,
+        0.8499999642372131,
+        0.8499999642372131,
+        0.8499999642372131
+      ],
+      "max_weight_change": {
+        "emb": 0.20925205945968628,
+        "head": 0.24766118824481964,
+        "hbias": 0.12252967059612274,
+        "w0": 0.24206684529781342,
+        "b0": 0.16901804506778717,
+        "a0": 0.0,
+        "w1": 0.2673458456993103,
+        "b1": 0.14557571709156036,
+        "a1": 0.0,
+        "w2": 0.304741770029068,
+        "b2": 0.125627338886261,
+        "a2": 0.0,
+        "w3": 0.27299678325653076,
+        "b3": 0.11794571578502655,
+        "a3": 0.0
+      }
+    },
+    "trace": {
+      "best_epoch": 35,
+      "validation_exact": 0.6875,
+      "validation_bpb": 0.36165660882517475,
+      "params": 204062,
+      "trainable": 204062,
+      "test": {
+        "correct": {
+          "ce": 0.11543949693441391,
+          "bpb": 0.16654398974999565,
+          "accuracy": 0.9375,
+          "first_accuracy": 0.75,
+          "targets": 64,
+          "reference_bytes_with_eos": 64,
+          "seconds": 0.0876381000271067,
+          "bytes_per_second": 730.2759870445003
+        },
+        "shuffled": {
+          "ce": 2.8141000270843506,
+          "bpb": 4.05988815364009,
+          "accuracy": 0.59375,
+          "first_accuracy": 0.0,
+          "targets": 64,
+          "reference_bytes_with_eos": 64,
+          "seconds": 0.07641960005275905,
+          "bytes_per_second": 837.4814832296331
+        },
+        "conditioning_gap_bpb": 3.8933441638900943,
+        "generation": {
+          "exact": 0.75,
+          "eos": 1.0,
+          "valid_utf8": 1.0,
+          "samples": [
+            {
+              "prompt": "Repeat the code A E.",
+              "reference": "A E",
+              "text": "A E",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": true
+            },
+            {
+              "prompt": "Copy the pair A E exactly.",
+              "reference": "A E",
+              "text": "E A",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code E A.",
+              "reference": "E A",
+              "text": "E A",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": true
+            },
+            {
+              "prompt": "Copy the pair E A exactly.",
+              "reference": "E A",
+              "text": "E A",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": true
+            },
+            {
+              "prompt": "Repeat the code B E.",
+              "reference": "B E",
+              "text": "C G",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair B E exactly.",
+              "reference": "B E",
+              "text": "C G",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code E B.",
+              "reference": "E B",
+              "text": "E B",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": true
+            },
+            {
+              "prompt": "Copy the pair E B exactly.",
+              "reference": "E B",
+              "text": "E B",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": true
+            },
+            {
+              "prompt": "Repeat the code D H.",
+              "reference": "D H",
+              "text": "D H",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": true
+            },
+            {
+              "prompt": "Copy the pair D H exactly.",
+              "reference": "D H",
+              "text": "D H",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": true
+            },
+            {
+              "prompt": "Repeat the code H D.",
+              "reference": "H D",
+              "text": "H D",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": true
+            },
+            {
+              "prompt": "Copy the pair H D exactly.",
+              "reference": "H D",
+              "text": "H D",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": true
+            },
+            {
+              "prompt": "Repeat the code C D.",
+              "reference": "C D",
+              "text": "C D",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": true
+            },
+            {
+              "prompt": "Copy the pair C D exactly.",
+              "reference": "C D",
+              "text": "C D",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": true
+            },
+            {
+              "prompt": "Repeat the code D C.",
+              "reference": "D C",
+              "text": "A B",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair D C exactly.",
+              "reference": "D C",
+              "text": "D C",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": true
+            }
+          ]
+        }
+      },
+      "unseen_answer_validation": {
+        "exact": 0.6875,
+        "eos": 1.0,
+        "valid_utf8": 1.0,
+        "samples": [
+          {
+            "prompt": "Repeat the code C F.",
+            "reference": "C F",
+            "text": "E C",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair C F exactly.",
+            "reference": "C F",
+            "text": "C F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          },
+          {
+            "prompt": "Repeat the code F C.",
+            "reference": "F C",
+            "text": "F E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair F C exactly.",
+            "reference": "F C",
+            "text": "F E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code B H.",
+            "reference": "B H",
+            "text": "B H",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          },
+          {
+            "prompt": "Copy the pair B H exactly.",
+            "reference": "B H",
+            "text": "B H",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          },
+          {
+            "prompt": "Repeat the code H B.",
+            "reference": "H B",
+            "text": "H B",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          },
+          {
+            "prompt": "Copy the pair H B exactly.",
+            "reference": "H B",
+            "text": "H B",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          },
+          {
+            "prompt": "Repeat the code A F.",
+            "reference": "A F",
+            "text": "E F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair A F exactly.",
+            "reference": "A F",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          },
+          {
+            "prompt": "Repeat the code F A.",
+            "reference": "F A",
+            "text": "F D",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair F A exactly.",
+            "reference": "F A",
+            "text": "F A",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          },
+          {
+            "prompt": "Repeat the code D E.",
+            "reference": "D E",
+            "text": "D E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          },
+          {
+            "prompt": "Copy the pair D E exactly.",
+            "reference": "D E",
+            "text": "D E",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          },
+          {
+            "prompt": "Repeat the code E D.",
+            "reference": "E D",
+            "text": "E D",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          },
+          {
+            "prompt": "Copy the pair E D exactly.",
+            "reference": "E D",
+            "text": "E D",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          }
+        ]
+      },
+      "decays": [
+        0.8231641054153442,
+        0.8266279697418213,
+        0.8341235518455505,
+        0.8385207653045654
+      ],
+      "max_weight_change": {
+        "emb": 0.9093644022941589,
+        "head": 0.552912175655365,
+        "hbias": 0.14395137131214142,
+        "w0": 1.3611464500427246,
+        "b0": 0.15433341264724731,
+        "a0": 0.19666743278503418,
+        "w1": 1.2631200551986694,
+        "b1": 0.15316036343574524,
+        "a1": 0.17268598079681396,
+        "w2": 0.9772881269454956,
+        "b2": 0.17892102897167206,
+        "a2": 0.11946260929107666,
+        "w3": 0.8479368090629578,
+        "b3": 0.17587874829769135,
+        "a3": 0.08733808994293213
+      }
+    },
+    "trace_frozen": {
+      "best_epoch": 1,
+      "validation_exact": 0.125,
+      "validation_bpb": 7.024996665641852,
+      "params": 204062,
+      "trainable": 36378,
+      "test": {
+        "correct": {
+          "ce": 4.902868270874023,
+          "bpb": 7.073343740521801,
+          "accuracy": 0.1875,
+          "first_accuracy": 0.125,
+          "targets": 64,
+          "reference_bytes_with_eos": 64,
+          "seconds": 0.08725280000362545,
+          "bytes_per_second": 733.5008159891801
+        },
+        "shuffled": {
+          "ce": 4.904599189758301,
+          "bpb": 7.075840928612329,
+          "accuracy": 0.1875,
+          "first_accuracy": 0.125,
+          "targets": 64,
+          "reference_bytes_with_eos": 64,
+          "seconds": 0.07602160004898906,
+          "bytes_per_second": 841.8659954375833
+        },
+        "conditioning_gap_bpb": 0.002497188090528013,
+        "generation": {
+          "exact": 0.0,
+          "eos": 1.0,
+          "valid_utf8": 1.0,
+          "samples": [
+            {
+              "prompt": "Repeat the code A E.",
+              "reference": "A E",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair A E exactly.",
+              "reference": "A E",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code E A.",
+              "reference": "E A",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair E A exactly.",
+              "reference": "E A",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code B E.",
+              "reference": "B E",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair B E exactly.",
+              "reference": "B E",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code E B.",
+              "reference": "E B",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair E B exactly.",
+              "reference": "E B",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code D H.",
+              "reference": "D H",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair D H exactly.",
+              "reference": "D H",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code H D.",
+              "reference": "H D",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair H D exactly.",
+              "reference": "H D",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code C D.",
+              "reference": "C D",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair C D exactly.",
+              "reference": "C D",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Repeat the code D C.",
+              "reference": "D C",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            },
+            {
+              "prompt": "Copy the pair D C exactly.",
+              "reference": "D C",
+              "text": "A F",
+              "eos": true,
+              "valid_utf8": true,
+              "tokens": 3,
+              "exact": false
+            }
+          ]
+        }
+      },
+      "unseen_answer_validation": {
+        "exact": 0.125,
+        "eos": 1.0,
+        "valid_utf8": 1.0,
+        "samples": [
+          {
+            "prompt": "Repeat the code C F.",
+            "reference": "C F",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair C F exactly.",
+            "reference": "C F",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code F C.",
+            "reference": "F C",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair F C exactly.",
+            "reference": "F C",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code B H.",
+            "reference": "B H",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair B H exactly.",
+            "reference": "B H",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code H B.",
+            "reference": "H B",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair H B exactly.",
+            "reference": "H B",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code A F.",
+            "reference": "A F",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          },
+          {
+            "prompt": "Copy the pair A F exactly.",
+            "reference": "A F",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": true
+          },
+          {
+            "prompt": "Repeat the code F A.",
+            "reference": "F A",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair F A exactly.",
+            "reference": "F A",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code D E.",
+            "reference": "D E",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair D E exactly.",
+            "reference": "D E",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Repeat the code E D.",
+            "reference": "E D",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          },
+          {
+            "prompt": "Copy the pair E D exactly.",
+            "reference": "E D",
+            "text": "A F",
+            "eos": true,
+            "valid_utf8": true,
+            "tokens": 3,
+            "exact": false
+          }
+        ]
+      },
+      "decays": [
+        0.8499999642372131,
+        0.8499999642372131,
+        0.8499999642372131,
+        0.8499999642372131
+      ],
+      "max_weight_change": {
+        "emb": 0.0,
+        "head": 0.08051665127277374,
+        "hbias": 0.07998435944318771,
+        "w0": 0.0,
+        "b0": 0.0,
+        "a0": 0.0,
+        "w1": 0.0,
+        "b1": 0.0,
+        "a1": 0.0,
+        "w2": 0.0,
+        "b2": 0.0,
+        "a2": 0.0,
+        "w3": 0.0,
+        "b3": 0.0,
+        "a3": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "rows": 278,
+  "added": 72,
+  "split": {
+    "train": 238,
+    "val": 40
+  },
+  "target_bytes": {
+    "train": 35517,
+    "val": 5647
+  },
+  "sha256": "fae59aba1d1272354833eaee5f2d29db5dacbb65d5f9c8d918754b6ec2c7bc08",
+  "note": "Preserves existing split. Added contrastive and concise QA. Small synthetic research corpus; not a general language pretraining dataset. Validation not a guarantee of unseen topics or semantic competence."
+}

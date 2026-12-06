@@ -1,0 +1,112 @@
+{"prompt": "Repeat the code B G.", "answer": "B G", "split": "train"}
+{"prompt": "Copy the pair B G exactly.", "answer": "B G", "split": "train"}
+{"prompt": "Repeat the code G B.", "answer": "G B", "split": "train"}
+{"prompt": "Copy the pair G B exactly.", "answer": "G B", "split": "train"}
+{"prompt": "Repeat the code C E.", "answer": "C E", "split": "train"}
+{"prompt": "Copy the pair C E exactly.", "answer": "C E", "split": "train"}
+{"prompt": "Repeat the code E C.", "answer": "E C", "split": "train"}
+{"prompt": "Copy the pair E C exactly.", "answer": "E C", "split": "train"}
+{"prompt": "Repeat the code A H.", "answer": "A H", "split": "train"}
+{"prompt": "Copy the pair A H exactly.", "answer": "A H", "split": "train"}
+{"prompt": "Repeat the code H A.", "answer": "H A", "split": "train"}
+{"prompt": "Copy the pair H A exactly.", "answer": "H A", "split": "train"}
+{"prompt": "Repeat the code A D.", "answer": "A D", "split": "train"}
+{"prompt": "Copy the pair A D exactly.", "answer": "A D", "split": "train"}
+{"prompt": "Repeat the code D A.", "answer": "D A", "split": "train"}
+{"prompt": "Copy the pair D A exactly.", "answer": "D A", "split": "train"}
+{"prompt": "Repeat the code A B.", "answer": "A B", "split": "train"}
+{"prompt": "Copy the pair A B exactly.", "answer": "A B", "split": "train"}
+{"prompt": "Repeat the code B A.", "answer": "B A", "split": "train"}
+{"prompt": "Copy the pair B A exactly.", "answer": "B A", "split": "train"}
+{"prompt": "Repeat the code A G.", "answer": "A G", "split": "train"}
+{"prompt": "Copy the pair A G exactly.", "answer": "A G", "split": "train"}
+{"prompt": "Repeat the code G A.", "answer": "G A", "split": "train"}
+{"prompt": "Copy the pair G A exactly.", "answer": "G A", "split": "train"}
+{"prompt": "Repeat the code E H.", "answer": "E H", "split": "train"}
+{"prompt": "Copy the pair E H exactly.", "answer": "E H", "split": "train"}
+{"prompt": "Repeat the code H E.", "answer": "H E", "split": "train"}
+{"prompt": "Copy the pair H E exactly.", "answer": "H E", "split": "train"}
+{"prompt": "Repeat the code E F.", "answer": "E F", "split": "train"}
+{"prompt": "Copy the pair E F exactly.", "answer": "E F", "split": "train"}
+{"prompt": "Repeat the code F E.", "answer": "F E", "split": "train"}
+{"prompt": "Copy the pair F E exactly.", "answer": "F E", "split": "train"}
+{"prompt": "Repeat the code C H.", "answer": "C H", "split": "train"}
+{"prompt": "Copy the pair C H exactly.", "answer": "C H", "split": "train"}
+{"prompt": "Repeat the code H C.", "answer": "H C", "split": "train"}
+{"prompt": "Copy the pair H C exactly.", "answer": "H C", "split": "train"}
+{"prompt": "Repeat the code D F.", "answer": "D F", "split": "train"}
+{"prompt": "Copy the pair D F exactly.", "answer": "D F", "split": "train"}
+{"prompt": "Repeat the code F D.", "answer": "F D", "split": "train"}
+{"prompt": "Copy the pair F D exactly.", "answer": "F D", "split": "train"}
+{"prompt": "Repeat the code A C.", "answer": "A C", "split": "train"}
+{"prompt": "Copy the pair A C exactly.", "answer": "A C", "split": "train"}
+{"prompt": "Repeat the code C A.", "answer": "C A", "split": "train"}
+{"prompt": "Copy the pair C A exactly.", "answer": "C A", "split": "train"}
+{"prompt": "Repeat the code C G.", "answer": "C G", "split": "train"}
+{"prompt": "Copy the pair C G exactly.", "answer": "C G", "split": "train"}
+{"prompt": "Repeat the code G C.", "answer": "G C", "split": "train"}
+{"prompt": "Copy the pair G C exactly.", "answer": "G C", "split": "train"}
+{"prompt": "Repeat the code F G.", "answer": "F G", "split": "train"}
+{"prompt": "Copy the pair F G exactly.", "answer": "F G", "split": "train"}
+{"prompt": "Repeat the code G F.", "answer": "G F", "split": "train"}
+{"prompt": "Copy the pair G F exactly.", "answer": "G F", "split": "train"}
+{"prompt": "Repeat the code E G.", "answer": "E G", "split": "train"}
+{"prompt": "Copy the pair E G exactly.", "answer": "E G", "split": "train"}
+{"prompt": "Repeat the code G E.", "answer": "G E", "split": "train"}
+{"prompt": "Copy the pair G E exactly.", "answer": "G E", "split": "train"}
+{"prompt": "Repeat the code B C.", "answer": "B C", "split": "train"}
+{"prompt": "Copy the pair B C exactly.", "answer": "B C", "split": "train"}
+{"prompt": "Repeat the code C B.", "answer": "C B", "split": "train"}
+{"prompt": "Copy the pair C B exactly.", "answer": "C B", "split": "train"}
+{"prompt": "Repeat the code G H.", "answer": "G H", "split": "train"}
+{"prompt": "Copy the pair G H exactly.", "answer": "G H", "split": "train"}
+{"prompt": "Repeat the code H G.", "answer": "H G", "split": "train"}
+{"prompt": "Copy the pair H G exactly.", "answer": "H G", "split": "train"}
+{"prompt": "Repeat the code F H.", "answer": "F H", "split": "train"}
+{"prompt": "Copy the pair F H exactly.", "answer": "F H", "split": "train"}
+{"prompt": "Repeat the code H F.", "answer": "H F", "split": "train"}
+{"prompt": "Copy the pair H F exactly.", "answer": "H F", "split": "train"}
+{"prompt": "Repeat the code D G.", "answer": "D G", "split": "train"}
+{"prompt": "Copy the pair D G exactly.", "answer": "D G", "split": "train"}
+{"prompt": "Repeat the code G D.", "answer": "G D", "split": "train"}
+{"prompt": "Copy the pair G D exactly.", "answer": "G D", "split": "train"}
+{"prompt": "Repeat the code B F.", "answer": "B F", "split": "train"}
+{"prompt": "Copy the pair B F exactly.", "answer": "B F", "split": "train"}
+{"prompt": "Repeat the code F B.", "answer": "F B", "split": "train"}
+{"prompt": "Copy the pair F B exactly.", "answer": "F B", "split": "train"}
+{"prompt": "Repeat the code B D.", "answer": "B D", "split": "train"}
+{"prompt": "Copy the pair B D exactly.", "answer": "B D", "split": "train"}
+{"prompt": "Repeat the code D B.", "answer": "D B", "split": "train"}
+{"prompt": "Copy the pair D B exactly.", "answer": "D B", "split": "train"}
+{"prompt": "Repeat the code C F.", "answer": "C F", "split": "val"}
+{"prompt": "Copy the pair C F exactly.", "answer": "C F", "split": "val"}
+{"prompt": "Repeat the code F C.", "answer": "F C", "split": "val"}
+{"prompt": "Copy the pair F C exactly.", "answer": "F C", "split": "val"}
+{"prompt": "Repeat the code B H.", "answer": "B H", "split": "val"}
+{"prompt": "Copy the pair B H exactly.", "answer": "B H", "split": "val"}
+{"prompt": "Repeat the code H B.", "answer": "H B", "split": "val"}
+{"prompt": "Copy the pair H B exactly.", "answer": "H B", "split": "val"}
+{"prompt": "Repeat the code A F.", "answer": "A F", "split": "val"}
+{"prompt": "Copy the pair A F exactly.", "answer": "A F", "split": "val"}
+{"prompt": "Repeat the code F A.", "answer": "F A", "split": "val"}
+{"prompt": "Copy the pair F A exactly.", "answer": "F A", "split": "val"}
+{"prompt": "Repeat the code D E.", "answer": "D E", "split": "val"}
+{"prompt": "Copy the pair D E exactly.", "answer": "D E", "split": "val"}
+{"prompt": "Repeat the code E D.", "answer": "E D", "split": "val"}
+{"prompt": "Copy the pair E D exactly.", "answer": "E D", "split": "val"}
+{"prompt": "Repeat the code A E.", "answer": "A E", "split": "test"}
+{"prompt": "Copy the pair A E exactly.", "answer": "A E", "split": "test"}
+{"prompt": "Repeat the code E A.", "answer": "E A", "split": "test"}
+{"prompt": "Copy the pair E A exactly.", "answer": "E A", "split": "test"}
+{"prompt": "Repeat the code B E.", "answer": "B E", "split": "test"}
+{"prompt": "Copy the pair B E exactly.", "answer": "B E", "split": "test"}
+{"prompt": "Repeat the code E B.", "answer": "E B", "split": "test"}
+{"prompt": "Copy the pair E B exactly.", "answer": "E B", "split": "test"}
+{"prompt": "Repeat the code D H.", "answer": "D H", "split": "test"}
+{"prompt": "Copy the pair D H exactly.", "answer": "D H", "split": "test"}
+{"prompt": "Repeat the code H D.", "answer": "H D", "split": "test"}
+{"prompt": "Copy the pair H D exactly.", "answer": "H D", "split": "test"}
+{"prompt": "Repeat the code C D.", "answer": "C D", "split": "test"}
+{"prompt": "Copy the pair C D exactly.", "answer": "C D", "split": "test"}
+{"prompt": "Repeat the code D C.", "answer": "D C", "split": "test"}
+{"prompt": "Copy the pair D C exactly.", "answer": "D C", "split": "test"}

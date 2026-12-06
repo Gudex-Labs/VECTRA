@@ -1,0 +1,19 @@
+{
+  "generator": "deterministic synthetic copy task, created for VCAT 0.3j",
+  "seed": 901,
+  "sha256": "7f3dec523a488121ee316ec0cabd075d76419ef37681f6c9f1492e15569fd8a2",
+  "splits": {
+    "train": {
+      "records": 80,
+      "unique_answers": 40
+    },
+    "val": {
+      "records": 16,
+      "unique_answers": 8
+    },
+    "test": {
+      "records": 16,
+      "unique_answers": 8
+    }
+  }
+}

@@ -1,0 +1,13 @@
+test_checkpoint (test_language_units.UnitTests.test_checkpoint) ... ok
+test_compression (test_language_units.UnitTests.test_compression) ... ok
+test_dataset (test_language_units.UnitTests.test_dataset) ... ok
+test_mask_and_readonly (test_language_units.UnitTests.test_mask_and_readonly) ... ok
+test_no_cross_boundary (test_language_units.UnitTests.test_no_cross_boundary) ... ok
+test_roundtrip (test_language_units.UnitTests.test_roundtrip) ... ok
+test_sdk (test_language_units.UnitTests.test_sdk) ... skipped 'SDK not installed'
+test_variable_vocabulary (test_language_units.UnitTests.test_variable_vocabulary) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.040s
+
+OK (skipped=1)

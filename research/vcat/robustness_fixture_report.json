@@ -1,0 +1,180 @@
+{
+  "base_sha256": "14978e9fe5086079a7bef70f698ab418043d23237f1a80c22b75e371b5dcc52a",
+  "data_sha256": "fb29243fe518b95d3c6b0b74d93a004227e2b5212ecc77094b86b844b3c38748",
+  "stats_sha256": "1da7bd8687ea2363d0f33341ca5fb7eb383ee19b788c908426c8390e062f63ff",
+  "fixture": true,
+  "seed": 42,
+  "split_audit": {
+    "train": {
+      "records": 558,
+      "answer_seen_in_train": 558
+    },
+    "val": {
+      "records": 120,
+      "answer_seen_in_train": 80
+    },
+    "test": {
+      "records": 80,
+      "answer_seen_in_train": 80
+    }
+  },
+  "selection": "maximum validation exact then minimum validation BPB; probes/test only after all checkpoints fixed",
+  "results": {
+    "idf": {
+      "best_epoch": 12,
+      "validation_exact": 0.6,
+      "validation_bpb": 0.7248991138661336,
+      "checkpoint_sha256": "a9c90cabaa9ef936df8c30582613b328f2b56c7f5b9e1cfa0de7deeb1ca110d7",
+      "params": 361216,
+      "test": {
+        "ce": 0.35160548497263383,
+        "bits_per_byte": 0.13638052883196328,
+        "accuracy": 0.9577522559474979,
+        "first_token_accuracy": 0.7875,
+        "targets": 2438,
+        "seconds": 0.01694060799854924
+      },
+      "shuffled": {
+        "ce": 1.2808812480172336,
+        "bits_per_byte": 0.49682746555882573,
+        "accuracy": 0.6251025430680885,
+        "first_token_accuracy": 0.0875,
+        "targets": 2438,
+        "seconds": 0.010879183000724879
+      },
+      "conditioning_gap_bpb": 0.36044693672686245,
+      "generation": {
+        "exact": 0.3125,
+        "eos": 1.0,
+        "valid_utf8": 1.0
+      },
+      "stress_generation": {
+        "exact": 0.0,
+        "eos": 0.95,
+        "valid_utf8": 1.0
+      },
+      "fresh_generation": [
+        {
+          "exact": 0.0625,
+          "eos": 0.9125,
+          "valid_utf8": 1.0
+        },
+        {
+          "exact": 0.1375,
+          "eos": 0.9875,
+          "valid_utf8": 1.0
+        }
+      ],
+      "unseen_answer_validation": {
+        "exact": 0.0,
+        "eos": 0.85,
+        "valid_utf8": 1.0
+      }
+    },
+    "stable": {
+      "best_epoch": 12,
+      "validation_exact": 0.65,
+      "validation_bpb": 0.699732438129128,
+      "checkpoint_sha256": "fee07f05e5a97ed05e32805d915f1dd58a3976de402144d83289e6c039b59d85",
+      "params": 361216,
+      "test": {
+        "ce": 0.13249064469748192,
+        "bits_per_byte": 0.05139039338517912,
+        "accuracy": 0.9991796554552912,
+        "first_token_accuracy": 1.0,
+        "targets": 2438,
+        "seconds": 0.013440175000141608
+      },
+      "shuffled": {
+        "ce": 1.4736221976902173,
+        "bits_per_byte": 0.5715877118218277,
+        "accuracy": 0.5898277276456112,
+        "first_token_accuracy": 0.1125,
+        "targets": 2438,
+        "seconds": 0.011615249999522348
+      },
+      "conditioning_gap_bpb": 0.5201973184366485,
+      "generation": {
+        "exact": 0.975,
+        "eos": 1.0,
+        "valid_utf8": 1.0
+      },
+      "stress_generation": {
+        "exact": 0.975,
+        "eos": 1.0,
+        "valid_utf8": 1.0
+      },
+      "fresh_generation": [
+        {
+          "exact": 0.975,
+          "eos": 1.0,
+          "valid_utf8": 1.0
+        },
+        {
+          "exact": 0.9875,
+          "eos": 1.0,
+          "valid_utf8": 1.0
+        }
+      ],
+      "unseen_answer_validation": {
+        "exact": 0.0,
+        "eos": 0.975,
+        "valid_utf8": 1.0
+      }
+    },
+    "stable_no_core": {
+      "best_epoch": 12,
+      "validation_exact": 0.6333333333333333,
+      "validation_bpb": 0.6916098923139853,
+      "checkpoint_sha256": "963ff59ccc2cde3d5dc3bb63e4d6f9f0e57b8fe23d412bda89140a226ae2eedd",
+      "params": 361216,
+      "test": {
+        "ce": 0.14409553271224013,
+        "bits_per_byte": 0.05589169052680823,
+        "accuracy": 0.9983593109105825,
+        "first_token_accuracy": 1.0,
+        "targets": 2438,
+        "seconds": 0.01163826300034998
+      },
+      "shuffled": {
+        "ce": 1.4309821312695472,
+        "bits_per_byte": 0.5550485079230784,
+        "accuracy": 0.5963904840032814,
+        "first_token_accuracy": 0.1125,
+        "targets": 2438,
+        "seconds": 0.009247021000192035
+      },
+      "conditioning_gap_bpb": 0.49915681739627016,
+      "generation": {
+        "exact": 0.95,
+        "eos": 1.0,
+        "valid_utf8": 1.0
+      },
+      "stress_generation": {
+        "exact": 0.95,
+        "eos": 1.0,
+        "valid_utf8": 1.0
+      },
+      "fresh_generation": [
+        {
+          "exact": 0.95,
+          "eos": 1.0,
+          "valid_utf8": 1.0
+        },
+        {
+          "exact": 0.95,
+          "eos": 1.0,
+          "valid_utf8": 1.0
+        }
+      ],
+      "unseen_answer_validation": {
+        "exact": 0.0,
+        "eos": 1.0,
+        "valid_utf8": 1.0
+      }
+    }
+  },
+  "cache_mib": 74.60273742675781,
+  "probe_note": "All test/stress/fresh definitions have training-seen answers. Fresh templates are new to this dataset, not independent of experiment design. Unseen-answer validation is not an independent test and may overlap topics. NoCore zeroes frozen logits during both training and generation; core still executes for parity, not a performance comparison.",
+  "local_experiment": "12 epochs; debug fixture checkpoint (not SDK), same training corpus, 4 CPU threads"
+}

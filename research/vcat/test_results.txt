@@ -1,0 +1,19 @@
+test_multistep_math (test_fast.PackedTests.test_multistep_math) ... ok
+test_nonfinite_rejected (test_fast.PackedTests.test_nonfinite_rejected) ... ok
+test_unsupported_rejected (test_fast.PackedTests.test_unsupported_rejected) ... ok
+test_validation_no_updates (test_fast.PackedTests.test_validation_no_updates) ... ok
+test_cpu (test_fast.SDKParity.test_cpu) ... skipped 'Original SDK not installed'
+test_cuda (test_fast.SDKParity.test_cuda) ... skipped 'Original SDK not installed'
+test_alignment_unicode (test_vcat.VCATTests.test_alignment_unicode) ... ok
+test_batch_masks (test_vcat.VCATTests.test_batch_masks) ... ok
+test_byte_map_roundtrip (test_vcat.VCATTests.test_byte_map_roundtrip) ... ok
+test_disjoint_prompts (test_vcat.VCATTests.test_disjoint_prompts) ... ok
+test_head_mixing (test_vcat.VCATTests.test_head_mixing) ... ok
+test_no_false_eos (test_vcat.VCATTests.test_no_false_eos) ... ok
+test_project (test_vcat.VCATTests.test_project) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.053s
+
+OK (skipped=2)
+128 prompts, split by topic: /tmp/tmp2ys399k7/p.jsonl

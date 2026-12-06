@@ -1,0 +1,13 @@
+test_forward_eligibility (test_recurrent_credit.RecurrentTests.test_forward_eligibility) ... ok
+test_full_local_credit (test_recurrent_credit.RecurrentTests.test_full_local_credit) ... ok
+test_nonfinite (test_recurrent_credit.RecurrentTests.test_nonfinite) ... ok
+test_order_and_padding (test_recurrent_credit.RecurrentTests.test_order_and_padding) ... ok
+test_order_probe (test_recurrent_credit.RecurrentTests.test_order_probe) ... ok
+test_roundtrip (test_recurrent_credit.RecurrentTests.test_roundtrip) ... ok
+test_validation_readonly (test_recurrent_credit.RecurrentTests.test_validation_readonly) ... ok
+test_sdk_roundtrip (test_recurrent_credit.SDKRecurrentTests.test_sdk_roundtrip) ... skipped 'Original SDK not installed'
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.728s
+
+OK (skipped=1)

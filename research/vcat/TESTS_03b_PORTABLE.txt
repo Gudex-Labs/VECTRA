@@ -1,0 +1,13 @@
+test_dataset (test_native_cpu.Corpus03Tests.test_dataset) ... ok
+test_all_active (test_native_cpu.NativeTests.test_all_active) ... ok
+test_device_rejected (test_native_cpu.NativeTests.test_device_rejected) ... ok
+test_invalid_layout (test_native_cpu.NativeTests.test_invalid_layout) ... ok
+test_matched_epoch (test_native_cpu.NativeTests.test_matched_epoch) ... ok
+test_multistep (test_native_cpu.NativeTests.test_multistep) ... ok
+test_readonly (test_native_cpu.NativeTests.test_readonly) ... ok
+test_sdk_checkpoint (test_native_cpu.NativeTests.test_sdk_checkpoint) ... skipped 'Original SDK not installed'
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.080s
+
+OK (skipped=1)

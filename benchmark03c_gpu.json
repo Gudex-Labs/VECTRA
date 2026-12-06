@@ -1,0 +1,144 @@
+{
+  "device": "NVIDIA GeForce GTX 1050 Ti",
+  "source": "original SDK Nano",
+  "records": 32,
+  "threads": 4,
+  "alpha": 0,
+  "results": [
+    {
+      "batch": 8,
+      "packed": {
+        "bytes": 2048,
+        "ce_nats": 3.5659002189786406,
+        "perplexity": 35.37128097467106,
+        "accuracy": 0.3125,
+        "soft_boundaries": 0,
+        "seconds": 9.159715600020718,
+        "bytes_per_second": 223.58772798528457,
+        "engine": "packed-torch-0.2",
+        "runtime_batch": 8,
+        "updates": 332,
+        "peak_cuda_allocated_mib": 12.5908203125,
+        "seconds_median": 9.097292600024957,
+        "bytes_per_second_median": 225.12192253708335,
+        "times_seconds": [
+          8.461781200021505,
+          9.097292600024957,
+          9.159715600020718
+        ]
+      },
+      "native": {
+        "bytes": 2048,
+        "ce_nats": 3.5659002515749307,
+        "perplexity": 35.37128212764361,
+        "accuracy": 0.3125,
+        "soft_boundaries": 0,
+        "seconds": 1.458969600033015,
+        "bytes_per_second": 1403.730413542308,
+        "engine": "native-cuda-0.3c-preview",
+        "runtime_batch": 8,
+        "updates": 332,
+        "peak_cuda_allocated_mib": 12.29541015625,
+        "seconds_median": 1.458969600033015,
+        "bytes_per_second_median": 1403.730413542308,
+        "times_seconds": [
+          1.607824399950914,
+          1.4080699000041932,
+          1.458969600033015
+        ]
+      },
+      "max_parameter_abs_difference": 2.980232238769531e-07,
+      "speedup": 6.235422999779498
+    },
+    {
+      "batch": 16,
+      "packed": {
+        "bytes": 2048,
+        "ce_nats": 4.0990866943320725,
+        "perplexity": 60.285203628774205,
+        "accuracy": 0.27685546875,
+        "soft_boundaries": 0,
+        "seconds": 4.6727507000323385,
+        "bytes_per_second": 438.2857403425838,
+        "engine": "packed-torch-0.2",
+        "runtime_batch": 16,
+        "updates": 174,
+        "peak_cuda_allocated_mib": 15.16845703125,
+        "seconds_median": 4.6727507000323385,
+        "bytes_per_second_median": 438.2857403425838,
+        "times_seconds": [
+          4.537643300020136,
+          4.683090699953027,
+          4.6727507000323385
+        ]
+      },
+      "native": {
+        "bytes": 2048,
+        "ce_nats": 4.099086716887541,
+        "perplexity": 60.28520498853524,
+        "accuracy": 0.27685546875,
+        "soft_boundaries": 0,
+        "seconds": 0.7353020000155084,
+        "bytes_per_second": 2785.2501420597323,
+        "engine": "native-cuda-0.3c-preview",
+        "runtime_batch": 16,
+        "updates": 174,
+        "peak_cuda_allocated_mib": 15.2763671875,
+        "seconds_median": 0.7450165000045672,
+        "bytes_per_second_median": 2748.9324061781786,
+        "times_seconds": [
+          0.7593449999694712,
+          0.7450165000045672,
+          0.7353020000155084
+        ]
+      },
+      "max_parameter_abs_difference": 2.086162567138672e-07,
+      "speedup": 6.272009680327472
+    },
+    {
+      "batch": 32,
+      "packed": {
+        "bytes": 2048,
+        "ce_nats": 4.769113400019705,
+        "perplexity": 117.81474109514996,
+        "accuracy": 0.24755859375,
+        "soft_boundaries": 0,
+        "seconds": 2.4569046999677084,
+        "bytes_per_second": 833.5691653106925,
+        "engine": "packed-torch-0.2",
+        "runtime_batch": 32,
+        "updates": 92,
+        "peak_cuda_allocated_mib": 17.60009765625,
+        "seconds_median": 2.456674699962605,
+        "bytes_per_second_median": 833.6472061324091,
+        "times_seconds": [
+          2.456674699962605,
+          2.4407429000129923,
+          2.4569046999677084
+        ]
+      },
+      "native": {
+        "bytes": 2048,
+        "ce_nats": 4.769113359274343,
+        "perplexity": 117.8147362947457,
+        "accuracy": 0.24755859375,
+        "soft_boundaries": 0,
+        "seconds": 0.3863595000002533,
+        "bytes_per_second": 5300.762631690582,
+        "engine": "native-cuda-0.3c-preview",
+        "runtime_batch": 32,
+        "updates": 92,
+        "peak_cuda_allocated_mib": 16.8544921875,
+        "seconds_median": 0.38704590004635975,
+        "bytes_per_second_median": 5291.362083294756,
+        "times_seconds": [
+          0.3891241000383161,
+          0.38704590004635975,
+          0.3863595000002533
+        ]
+      },
+      "max_parameter_abs_difference": 1.7881393432617188e-07,
+      "speedup": 6.3472438273299066
+    }
+  ]
+}

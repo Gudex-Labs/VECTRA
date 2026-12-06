@@ -1,0 +1,138 @@
+{
+  "device": "CPU",
+  "source": "original SDK Nano",
+  "records": 32,
+  "threads": 4,
+  "alpha": 0,
+  "results": [
+    {
+      "batch": 8,
+      "packed": {
+        "bytes": 2048,
+        "ce_nats": 3.56590016897826,
+        "perplexity": 35.37127920609359,
+        "accuracy": 0.3125,
+        "soft_boundaries": 0,
+        "seconds": 2.9915376999997534,
+        "bytes_per_second": 684.5977572003084,
+        "engine": "packed-torch-0.2",
+        "runtime_batch": 8,
+        "updates": 332,
+        "seconds_median": 3.1182432000059634,
+        "bytes_per_second_median": 656.7800741122704,
+        "times_seconds": [
+          3.130548399989493,
+          3.1182432000059634,
+          2.9915376999997534
+        ]
+      },
+      "native": {
+        "bytes": 2048,
+        "ce_nats": 3.5659001820749836,
+        "perplexity": 35.37127966934146,
+        "accuracy": 0.3125,
+        "soft_boundaries": 0,
+        "seconds": 0.7378766999463551,
+        "bytes_per_second": 2775.531467722037,
+        "engine": "native-cpu-0.3b-avx2",
+        "runtime_batch": 8,
+        "updates": 332,
+        "seconds_median": 0.7771338000311516,
+        "bytes_per_second_median": 2635.324830702133,
+        "times_seconds": [
+          0.7771338000311516,
+          0.7786323999753222,
+          0.7378766999463551
+        ]
+      },
+      "max_parameter_abs_difference": 3.5762786865234375e-07,
+      "speedup": 4.012492057199118
+    },
+    {
+      "batch": 16,
+      "packed": {
+        "bytes": 2048,
+        "ce_nats": 4.099086632777471,
+        "perplexity": 60.28519991794264,
+        "accuracy": 0.27685546875,
+        "soft_boundaries": 0,
+        "seconds": 1.767564499983564,
+        "bytes_per_second": 1158.656445079681,
+        "engine": "packed-torch-0.2",
+        "runtime_batch": 16,
+        "updates": 174,
+        "seconds_median": 1.7152235999819823,
+        "bytes_per_second_median": 1194.013421936075,
+        "times_seconds": [
+          1.6685851000365801,
+          1.7152235999819823,
+          1.767564499983564
+        ]
+      },
+      "native": {
+        "bytes": 2048,
+        "ce_nats": 4.099086686212104,
+        "perplexity": 60.28520313926024,
+        "accuracy": 0.27685546875,
+        "soft_boundaries": 0,
+        "seconds": 0.5580256000394002,
+        "bytes_per_second": 3670.0825192525185,
+        "engine": "native-cpu-0.3b-avx2",
+        "runtime_batch": 16,
+        "updates": 174,
+        "seconds_median": 0.5279999999911524,
+        "bytes_per_second_median": 3878.7878788528747,
+        "times_seconds": [
+          0.5279999999911524,
+          0.5244520999840461,
+          0.5580256000394002
+        ]
+      },
+      "max_parameter_abs_difference": 2.980232238769531e-07,
+      "speedup": 3.2485295454748555
+    },
+    {
+      "batch": 32,
+      "packed": {
+        "bytes": 2048,
+        "ce_nats": 4.769113390473649,
+        "perplexity": 117.8147399704838,
+        "accuracy": 0.24755859375,
+        "soft_boundaries": 0,
+        "seconds": 0.9567952000070363,
+        "bytes_per_second": 2140.478965597799,
+        "engine": "packed-torch-0.2",
+        "runtime_batch": 32,
+        "updates": 92,
+        "seconds_median": 0.9595407000160776,
+        "bytes_per_second_median": 2134.354488523191,
+        "times_seconds": [
+          0.9595407000160776,
+          1.0274766000220552,
+          0.9567952000070363
+        ]
+      },
+      "native": {
+        "bytes": 2048,
+        "ce_nats": 4.7691133541520685,
+        "perplexity": 117.81473569126632,
+        "accuracy": 0.24755859375,
+        "soft_boundaries": 0,
+        "seconds": 0.39370230003260076,
+        "bytes_per_second": 5201.900013869398,
+        "engine": "native-cpu-0.3b-avx2",
+        "runtime_batch": 32,
+        "updates": 92,
+        "seconds_median": 0.39370230003260076,
+        "bytes_per_second_median": 5201.900013869398,
+        "times_seconds": [
+          0.3930673000286333,
+          0.3938538000220433,
+          0.39370230003260076
+        ]
+      },
+      "max_parameter_abs_difference": 1.7881393432617188e-07,
+      "speedup": 2.4372240140243586
+    }
+  ]
+}

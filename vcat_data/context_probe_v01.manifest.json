@@ -1,0 +1,11 @@
+{
+  "kind": "synthetic arbitrary code-to-digit mapping",
+  "sha256": "6bc183206658f4d8f6603916d1fbd72c08c925481cd5fb90df636c6902909958",
+  "train": 96,
+  "val": 32,
+  "records": 128,
+  "unique_prompts": 128,
+  "training_targets": 192,
+  "validation_targets": 64,
+  "validation": "held-out prompt templates; same arbitrary map"
+}

@@ -1,0 +1,43 @@
+test_balanced_first_byte_and_eos (test_context_probe.ContextProbeTests.test_balanced_first_byte_and_eos) ... ok
+test_fixed_dataset (test_context_probe.ContextProbeTests.test_fixed_dataset) ... ok
+test_multistep_math (test_fast.PackedTests.test_multistep_math) ... ok
+test_nonfinite_rejected (test_fast.PackedTests.test_nonfinite_rejected) ... ok
+test_unsupported_rejected (test_fast.PackedTests.test_unsupported_rejected) ... ok
+test_validation_no_updates (test_fast.PackedTests.test_validation_no_updates) ... ok
+test_cpu (test_fast.SDKParity.test_cpu) ... skipped 'Original SDK not installed'
+test_cuda (test_fast.SDKParity.test_cuda) ... skipped 'Original SDK not installed'
+test_dataset (test_native_cpu.Corpus03Tests.test_dataset) ... ok
+test_all_active (test_native_cpu.NativeTests.test_all_active) ... ok
+test_device_rejected (test_native_cpu.NativeTests.test_device_rejected) ... ok
+test_invalid_layout (test_native_cpu.NativeTests.test_invalid_layout) ... ok
+test_matched_epoch (test_native_cpu.NativeTests.test_matched_epoch) ... ok
+test_multistep (test_native_cpu.NativeTests.test_multistep) ... ok
+test_readonly (test_native_cpu.NativeTests.test_readonly) ... ok
+test_sdk_checkpoint (test_native_cpu.NativeTests.test_sdk_checkpoint) ... skipped 'Original SDK not installed'
+test_cpu_rejected (test_native_cuda.CUDAContract.test_cpu_rejected) ... ok
+test_invalid_layout (test_native_cuda.CUDAParity.test_invalid_layout) ... skipped 'CUDA and native DLL required'
+test_matched_epoch_and_partial_batch (test_native_cuda.CUDAParity.test_matched_epoch_and_partial_batch) ... skipped 'CUDA and native DLL required'
+test_multistep_reference (test_native_cuda.CUDAParity.test_multistep_reference) ... skipped 'CUDA and native DLL required'
+test_nonfinite_rejected (test_native_cuda.CUDAParity.test_nonfinite_rejected) ... skipped 'CUDA and native DLL required'
+test_readonly_all_active (test_native_cuda.CUDAParity.test_readonly_all_active) ... skipped 'CUDA and native DLL required'
+test_sdk_roundtrip (test_native_cuda.CUDAParity.test_sdk_roundtrip) ... skipped 'CUDA and native DLL required'
+test_stable_route_tie (test_native_cuda.CUDAParity.test_stable_route_tie) ... skipped 'CUDA and native DLL required'
+test_alignment_unicode (test_vcat.VCATTests.test_alignment_unicode) ... ok
+test_batch_masks (test_vcat.VCATTests.test_batch_masks) ... ok
+test_byte_map_roundtrip (test_vcat.VCATTests.test_byte_map_roundtrip) ... ok
+test_disjoint_prompts (test_vcat.VCATTests.test_disjoint_prompts) ... ok
+test_head_mixing (test_vcat.VCATTests.test_head_mixing) ... ok
+test_no_false_eos (test_vcat.VCATTests.test_no_false_eos) ... ok
+test_project (test_vcat.VCATTests.test_project) ... ok
+test_dataset (test_vcat03.PreviewTests.test_dataset) ... ok
+test_duration (test_vcat03.PreviewTests.test_duration) ... ok
+test_monitor (test_vcat03.PreviewTests.test_monitor) ... ok
+test_progress_matches_answer_bytes (test_vcat03.PreviewTests.test_progress_matches_answer_bytes) ... ok
+test_sparse_cpu (test_vcat03.PreviewTests.test_sparse_cpu) ... ok
+test_sparse_cuda (test_vcat03.PreviewTests.test_sparse_cuda) ... skipped 'CUDA unavailable'
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.247s
+
+OK (skipped=11)
+128 prompts, split by topic: /tmp/tmp83rlt37m/p.jsonl

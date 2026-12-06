@@ -1,0 +1,2288 @@
+{
+  "trainable": {
+    "history": {
+      "best_epoch": 60,
+      "history": [
+        {
+          "epoch": 1,
+          "train": {
+            "ce": 3.178746280570825,
+            "accuracy": 0.4583333333333333,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 4.538475910822551,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 1.9285439153512318,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 3.273411750793457,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "ce": 1.625702156374852,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 2.6799609263738,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 1.36548055211703,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 2.1857715447743735,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "ce": 1.2857159699002902,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 2.0811906357606254,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 1.1782360076904297,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 1.9139514366785686,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 4,
+          "train": {
+            "ce": 1.1299184660116832,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 1.8552546401818593,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 1.0585971176624298,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 1.7418734232584636,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 5,
+          "train": {
+            "ce": 1.027872438232104,
+            "accuracy": 0.5052083333333334,
+            "first_byte_accuracy": 0.010416666666666666,
+            "first_byte_ce": 1.7131235301494598,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.9696771850188574,
+            "accuracy": 0.5416666666666666,
+            "first_byte_accuracy": 0.08333333333333333,
+            "first_byte_ce": 1.641283671061198,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 6,
+          "train": {
+            "ce": 0.9425582451124986,
+            "accuracy": 0.5677083333333334,
+            "first_byte_accuracy": 0.13541666666666666,
+            "first_byte_ce": 1.6013536353905995,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.8886431604623795,
+            "accuracy": 0.75,
+            "first_byte_accuracy": 0.5,
+            "first_byte_ce": 1.5136648019154866,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 7,
+          "train": {
+            "ce": 0.8786557565132777,
+            "accuracy": 0.7395833333333334,
+            "first_byte_accuracy": 0.4791666666666667,
+            "first_byte_ce": 1.5142222742239635,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.8251969491442045,
+            "accuracy": 0.8333333333333334,
+            "first_byte_accuracy": 0.6666666666666666,
+            "first_byte_ce": 1.4244765043258667,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 8,
+          "train": {
+            "ce": 0.812471279874444,
+            "accuracy": 0.796875,
+            "first_byte_accuracy": 0.59375,
+            "first_byte_ce": 1.4167119264602661,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.7674244691928228,
+            "accuracy": 0.875,
+            "first_byte_accuracy": 0.75,
+            "first_byte_ce": 1.3432903289794922,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 9,
+          "train": {
+            "ce": 0.7647973162432512,
+            "accuracy": 0.8072916666666666,
+            "first_byte_accuracy": 0.6145833333333334,
+            "first_byte_ce": 1.3496847252051036,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.7115056291222572,
+            "accuracy": 0.875,
+            "first_byte_accuracy": 0.75,
+            "first_byte_ce": 1.2614919344584148,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 10,
+          "train": {
+            "ce": 0.7143908493841687,
+            "accuracy": 0.859375,
+            "first_byte_accuracy": 0.71875,
+            "first_byte_ce": 1.2733957668145497,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.6682018836339315,
+            "accuracy": 0.8333333333333334,
+            "first_byte_accuracy": 0.6666666666666666,
+            "first_byte_ce": 1.194203495979309,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 11,
+          "train": {
+            "ce": 0.6738703098768989,
+            "accuracy": 0.8854166666666666,
+            "first_byte_accuracy": 0.7708333333333334,
+            "first_byte_ce": 1.2116787334283192,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.6303249274690946,
+            "accuracy": 0.9166666666666666,
+            "first_byte_accuracy": 0.8333333333333334,
+            "first_byte_ce": 1.1353805859883626,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 12,
+          "train": {
+            "ce": 0.6231353776529431,
+            "accuracy": 0.9010416666666666,
+            "first_byte_accuracy": 0.8020833333333334,
+            "first_byte_ce": 1.1262233555316925,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.6102423444390297,
+            "accuracy": 0.875,
+            "first_byte_accuracy": 0.75,
+            "first_byte_ce": 1.1071394681930542,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 13,
+          "train": {
+            "ce": 0.6138509220133225,
+            "accuracy": 0.9166666666666666,
+            "first_byte_accuracy": 0.8333333333333334,
+            "first_byte_ce": 1.1216729283332825,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.563048587491115,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 1.0266155401865642,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 14,
+          "train": {
+            "ce": 0.5702809263020754,
+            "accuracy": 0.953125,
+            "first_byte_accuracy": 0.90625,
+            "first_byte_ce": 1.045513649781545,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.5399050861597061,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.9894557396570841,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 15,
+          "train": {
+            "ce": 0.5402603956560293,
+            "accuracy": 0.9895833333333334,
+            "first_byte_accuracy": 0.9791666666666666,
+            "first_byte_ce": 0.9953620731830597,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.5093325401345888,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.9376544753710429,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 16,
+          "train": {
+            "ce": 0.5126831267649928,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.9483271489540736,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.4862897644440333,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8991275032361349,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 17,
+          "train": {
+            "ce": 0.4931960503260295,
+            "accuracy": 0.96875,
+            "first_byte_accuracy": 0.9375,
+            "first_byte_ce": 0.9158008247613907,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.46769480655590695,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8690639535586039,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 18,
+          "train": {
+            "ce": 0.470838683967789,
+            "accuracy": 0.9739583333333334,
+            "first_byte_accuracy": 0.9479166666666666,
+            "first_byte_ce": 0.8784386763970057,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.44111168074111146,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8219144741694132,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 19,
+          "train": {
+            "ce": 0.44838480294371647,
+            "accuracy": 0.9947916666666666,
+            "first_byte_accuracy": 0.9895833333333334,
+            "first_byte_ce": 0.8385613958040873,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.4297190054009358,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8034085432688395,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 20,
+          "train": {
+            "ce": 0.4295750923144321,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8060843696196874,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.4058339949697256,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7595203717549642,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 21,
+          "train": {
+            "ce": 0.4049616454479595,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7602556844552358,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.38678058919807273,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7258603572845459,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 22,
+          "train": {
+            "ce": 0.3874010719979803,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7290566265583038,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.37321705495317775,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7020495732625326,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 23,
+          "train": {
+            "ce": 0.3714379201022287,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.700591837366422,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.35439777622620267,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6676297982533773,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 24,
+          "train": {
+            "ce": 0.35354064079001546,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6677525043487549,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.3351442292332649,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6324043869972229,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 25,
+          "train": {
+            "ce": 0.3376385476440191,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6385822345813116,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.3215327113866806,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6073827346165975,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 26,
+          "train": {
+            "ce": 0.3272578266914934,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6202549785375595,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.30952438960472745,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5855642557144165,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 27,
+          "train": {
+            "ce": 0.3079384749289602,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5837086886167526,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.29902250319719315,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5662784973780314,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 28,
+          "train": {
+            "ce": 0.2948846791405231,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5592990964651108,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.28096242404232424,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5323219100634257,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 29,
+          "train": {
+            "ce": 0.2832487050133447,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5376354232430458,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.271189047023654,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5140898923079172,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 30,
+          "train": {
+            "ce": 0.27216620083587867,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5169989441831907,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.2598347294454773,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.4929407238960266,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 31,
+          "train": {
+            "ce": 0.2608857626716296,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.49590524037679035,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.24858090250442424,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.4715677996476491,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 32,
+          "train": {
+            "ce": 0.25050671158048016,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.47622842093308765,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.23899151105433702,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.4537240167458852,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 33,
+          "train": {
+            "ce": 0.24086780939251184,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.45824968814849854,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.22895607724785805,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.4346943497657776,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 34,
+          "train": {
+            "ce": 0.2277649277045081,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.43297305951515835,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.22050339076668024,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.41886577010154724,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 35,
+          "train": {
+            "ce": 0.22137801605276763,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.4212643379966418,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.21031626096616188,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.39956090847651166,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 36,
+          "train": {
+            "ce": 0.21065167027215162,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.40074919164180756,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.20180141491194567,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.38344937562942505,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 37,
+          "train": {
+            "ce": 0.20579478431803486,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.3920324941476186,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.19432665531833967,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.3692219356695811,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 38,
+          "train": {
+            "ce": 0.19654203241225332,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.37421608219544095,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.18939950534452996,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.36013611157735187,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 39,
+          "train": {
+            "ce": 0.1902226294235637,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.3623329574863116,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.18012648510436216,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.3422814607620239,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 40,
+          "train": {
+            "ce": 0.18305047632505497,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.348651943107446,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.17530037617931762,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.33325228095054626,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 41,
+          "train": {
+            "ce": 0.17587746035618088,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.3350359797477722,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.16751817831148705,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.31839253505071,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 42,
+          "train": {
+            "ce": 0.16721439780667424,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.31823719789584476,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.16216275515034795,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.30835528175036114,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 43,
+          "train": {
+            "ce": 0.16178863522751877,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.30801540116469067,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.1560196465191742,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.29670889178911847,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 44,
+          "train": {
+            "ce": 0.15614373178686947,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.29735341171423596,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.1501940799256166,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.28555246194203693,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 45,
+          "train": {
+            "ce": 0.15127712158331028,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.28804011394580203,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.14512677025049925,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.27594788869222003,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 46,
+          "train": {
+            "ce": 0.14548094768542796,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.2770384227236112,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.14053289343913397,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.26728026072184247,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 47,
+          "train": {
+            "ce": 0.14146576988666007,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.2694566957652569,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.13592380781968436,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.25845710436503094,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 48,
+          "train": {
+            "ce": 0.13715651142410934,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.26125604410966236,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.13151699646065632,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.25007375081380206,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 49,
+          "train": {
+            "ce": 0.13355157633001605,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.25450130303700763,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.1269533266313374,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.24135753512382507,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 50,
+          "train": {
+            "ce": 0.12728835510400435,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.24230525642633438,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.12327584298327565,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.23440073927243552,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 51,
+          "train": {
+            "ce": 0.12358487564294289,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.23530950024724007,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.11926173651590943,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.22674777607123056,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 52,
+          "train": {
+            "ce": 0.11978319904301316,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.2280636951327324,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.11602209166934092,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.22063222527503967,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 53,
+          "train": {
+            "ce": 0.1161913073156029,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.22119194890062013,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.1128913100498418,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.21467203895250955,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 54,
+          "train": {
+            "ce": 0.11331798291454713,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.21578164771199226,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.1091764426479737,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.20758376022179922,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 55,
+          "train": {
+            "ce": 0.11082274264966448,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.21116644392410913,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.10584927070885897,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.20120521386464438,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 56,
+          "train": {
+            "ce": 0.10652302644060303,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.2027969645957152,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.1028032898902893,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.19540281097094217,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 57,
+          "train": {
+            "ce": 0.10343529322805504,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.19688727582494417,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.1000762873639663,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.19023337960243225,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 58,
+          "train": {
+            "ce": 0.10085622139740735,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.192019023001194,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.09719505704318483,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.18471830089886984,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 59,
+          "train": {
+            "ce": 0.09762121096719056,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.18577493851383528,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.09492464487751325,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.18045483032862344,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 60,
+          "train": {
+            "ce": 0.09536854363977909,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.18155129874746004,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.09211792207012574,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.17507338027159372,
+            "bytes": 48
+          }
+        }
+      ],
+      "decay_change": 0.4399999976158142
+    },
+    "results": {
+      "correct": {
+        "baseline": {
+          "ce": 5.5606818199157715,
+          "accuracy": 0.0,
+          "first_byte_accuracy": 0.0,
+          "first_byte_ce": 5.5606818199157715,
+          "bytes": 48
+        },
+        "recurrent": {
+          "ce": 0.09241882214943568,
+          "accuracy": 1.0,
+          "first_byte_accuracy": 1.0,
+          "first_byte_ce": 0.17573241392771402,
+          "bytes": 48
+        }
+      },
+      "shuffled": {
+        "baseline": {
+          "ce": 5.5606818199157715,
+          "accuracy": 0.0,
+          "first_byte_accuracy": 0.0,
+          "first_byte_ce": 5.5606818199157715,
+          "bytes": 48
+        },
+        "recurrent": {
+          "ce": 0.5832900063445171,
+          "accuracy": 0.8333333333333334,
+          "first_byte_accuracy": 0.6666666666666666,
+          "first_byte_ce": 1.154703696568807,
+          "bytes": 48
+        }
+      },
+      "empty": {
+        "baseline": {
+          "ce": 5.5606818199157715,
+          "accuracy": 0.0,
+          "first_byte_accuracy": 0.0,
+          "first_byte_ce": 5.5606818199157715,
+          "bytes": 48
+        },
+        "recurrent": {
+          "ce": 0.756826258962974,
+          "accuracy": 0.625,
+          "first_byte_accuracy": 0.25,
+          "first_byte_ce": 1.5093156099319458,
+          "bytes": 48
+        }
+      },
+      "reversed_original_target": {
+        "baseline": {
+          "ce": 5.5606818199157715,
+          "accuracy": 0.0,
+          "first_byte_accuracy": 0.0,
+          "first_byte_ce": 5.5606818199157715,
+          "bytes": 48
+        },
+        "recurrent": {
+          "ce": 1.8760395053153236,
+          "accuracy": 0.5,
+          "first_byte_accuracy": 0.0,
+          "first_byte_ce": 3.734609683354696,
+          "bytes": 48
+        }
+      },
+      "reversed_correct_target": {
+        "baseline": {
+          "ce": 5.5606818199157715,
+          "accuracy": 0.0,
+          "first_byte_accuracy": 0.0,
+          "first_byte_ce": 5.5606818199157715,
+          "bytes": 48
+        },
+        "recurrent": {
+          "ce": 0.09241882214943568,
+          "accuracy": 1.0,
+          "first_byte_accuracy": 1.0,
+          "first_byte_ce": 0.17573241392771402,
+          "bytes": 48
+        }
+      },
+      "both_exact_sequence_accuracy": 1.0,
+      "samples": [
+        {
+          "prompt": "Tell me first: AB",
+          "reference": "A",
+          "baseline": "",
+          "recurrent": "A"
+        },
+        {
+          "prompt": "Tell me first: AC",
+          "reference": "A",
+          "baseline": "",
+          "recurrent": "A"
+        },
+        {
+          "prompt": "Tell me first: AD",
+          "reference": "A",
+          "baseline": "",
+          "recurrent": "A"
+        },
+        {
+          "prompt": "Tell me first: BA",
+          "reference": "B",
+          "baseline": "",
+          "recurrent": "B"
+        },
+        {
+          "prompt": "Tell me first: BC",
+          "reference": "B",
+          "baseline": "",
+          "recurrent": "B"
+        }
+      ]
+    }
+  },
+  "fixed_recurrence": {
+    "history": {
+      "best_epoch": 60,
+      "history": [
+        {
+          "epoch": 1,
+          "train": {
+            "ce": 3.1803857013583183,
+            "accuracy": 0.4583333333333333,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 4.539962987105052,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 1.9334914982318878,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 3.279674212137858,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 2,
+          "train": {
+            "ce": 1.6344709048668544,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 2.690233806769053,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 1.3795169691244762,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 2.2015692392985025,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 3,
+          "train": {
+            "ce": 1.3056526966392994,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 2.103054851293564,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 1.2061865280071895,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 1.9449683825174968,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 4,
+          "train": {
+            "ce": 1.1659606943527858,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 1.895804504553477,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 1.104857976237933,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 1.7944093147913616,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 5,
+          "train": {
+            "ce": 1.0827371639509995,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 1.7768052121003468,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 1.0350077996651332,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 1.7216464281082153,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 6,
+          "train": {
+            "ce": 1.0158171132206917,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 1.6916225850582123,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.9722857723633448,
+            "accuracy": 0.5,
+            "first_byte_accuracy": 0.0,
+            "first_byte_ce": 1.6188197135925293,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 7,
+          "train": {
+            "ce": 0.970952949176232,
+            "accuracy": 0.5208333333333334,
+            "first_byte_accuracy": 0.041666666666666664,
+            "first_byte_ce": 1.63340096672376,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.9283252954483032,
+            "accuracy": 0.625,
+            "first_byte_accuracy": 0.25,
+            "first_byte_ce": 1.5601585706075032,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 8,
+          "train": {
+            "ce": 0.9238471736510595,
+            "accuracy": 0.625,
+            "first_byte_accuracy": 0.25,
+            "first_byte_ce": 1.5673469305038452,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.8889289100964864,
+            "accuracy": 0.875,
+            "first_byte_accuracy": 0.75,
+            "first_byte_ce": 1.5105987787246704,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 9,
+          "train": {
+            "ce": 0.8944593481719494,
+            "accuracy": 0.7239583333333334,
+            "first_byte_accuracy": 0.4479166666666667,
+            "first_byte_ce": 1.5321254034837086,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.8510947624842325,
+            "accuracy": 0.75,
+            "first_byte_accuracy": 0.5,
+            "first_byte_ce": 1.4653167724609375,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 10,
+          "train": {
+            "ce": 0.860979680592815,
+            "accuracy": 0.7239583333333334,
+            "first_byte_accuracy": 0.4479166666666667,
+            "first_byte_ce": 1.4870469868183136,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.8216814895470937,
+            "accuracy": 0.75,
+            "first_byte_accuracy": 0.5,
+            "first_byte_ce": 1.4249790906906128,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 11,
+          "train": {
+            "ce": 0.8311954444895188,
+            "accuracy": 0.7864583333333334,
+            "first_byte_accuracy": 0.5729166666666666,
+            "first_byte_ce": 1.446143349011739,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.7916364495952924,
+            "accuracy": 0.8333333333333334,
+            "first_byte_accuracy": 0.6666666666666666,
+            "first_byte_ce": 1.3797810475031536,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 12,
+          "train": {
+            "ce": 0.7887320624043545,
+            "accuracy": 0.8072916666666666,
+            "first_byte_accuracy": 0.6145833333333334,
+            "first_byte_ce": 1.3763547043005626,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.7797181308269501,
+            "accuracy": 0.875,
+            "first_byte_accuracy": 0.75,
+            "first_byte_ce": 1.3667666514714558,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 13,
+          "train": {
+            "ce": 0.7886777905126413,
+            "accuracy": 0.796875,
+            "first_byte_accuracy": 0.59375,
+            "first_byte_ce": 1.3908716837565105,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.7385511696338654,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 1.2990726232528687,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 14,
+          "train": {
+            "ce": 0.752662904560566,
+            "accuracy": 0.84375,
+            "first_byte_accuracy": 0.6875,
+            "first_byte_ce": 1.3298570811748505,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.7217082728942236,
+            "accuracy": 0.875,
+            "first_byte_accuracy": 0.75,
+            "first_byte_ce": 1.276314417521159,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 15,
+          "train": {
+            "ce": 0.7267833712200323,
+            "accuracy": 0.8541666666666666,
+            "first_byte_accuracy": 0.7083333333333334,
+            "first_byte_ce": 1.2902917861938477,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.6966859151919683,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 1.233731746673584,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 16,
+          "train": {
+            "ce": 0.7043220177292824,
+            "accuracy": 0.9583333333333334,
+            "first_byte_accuracy": 0.9166666666666666,
+            "first_byte_ce": 1.2539456685384114,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.6790033479531606,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 1.2074954112370808,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 17,
+          "train": {
+            "ce": 0.6900910958647728,
+            "accuracy": 0.8802083333333334,
+            "first_byte_accuracy": 0.7604166666666666,
+            "first_byte_ce": 1.23243843515714,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.6684655770659447,
+            "accuracy": 0.7916666666666666,
+            "first_byte_accuracy": 0.5833333333333334,
+            "first_byte_ce": 1.1987271706263225,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 18,
+          "train": {
+            "ce": 0.6743964416285356,
+            "accuracy": 0.8645833333333334,
+            "first_byte_accuracy": 0.7291666666666666,
+            "first_byte_ce": 1.2121136486530304,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.6432780474424362,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 1.1527642806371052,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 19,
+          "train": {
+            "ce": 0.6578197392324606,
+            "accuracy": 0.8802083333333334,
+            "first_byte_accuracy": 0.7604166666666666,
+            "first_byte_ce": 1.1847723027070363,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.6366960480809212,
+            "accuracy": 0.9375,
+            "first_byte_accuracy": 0.875,
+            "first_byte_ce": 1.1431598663330078,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 20,
+          "train": {
+            "ce": 0.6427905671298504,
+            "accuracy": 0.9635416666666666,
+            "first_byte_accuracy": 0.9270833333333334,
+            "first_byte_ce": 1.1609526375929515,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.6170480127135912,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 1.1104573806126912,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 21,
+          "train": {
+            "ce": 0.6206575358907381,
+            "accuracy": 0.9635416666666666,
+            "first_byte_accuracy": 0.9270833333333334,
+            "first_byte_ce": 1.1220581829547882,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.6013989535470804,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 1.0862046082814534,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 22,
+          "train": {
+            "ce": 0.6065720319747925,
+            "accuracy": 0.9739583333333334,
+            "first_byte_accuracy": 0.9479166666666666,
+            "first_byte_ce": 1.0991681118806202,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.5959511436522007,
+            "accuracy": 0.9166666666666666,
+            "first_byte_accuracy": 0.8333333333333334,
+            "first_byte_ce": 1.0802301963170369,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 23,
+          "train": {
+            "ce": 0.5953921827798089,
+            "accuracy": 0.9739583333333334,
+            "first_byte_accuracy": 0.9479166666666666,
+            "first_byte_ce": 1.0822414656480153,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.5786675997078419,
+            "accuracy": 0.9583333333333334,
+            "first_byte_accuracy": 0.9166666666666666,
+            "first_byte_ce": 1.051213026046753,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 24,
+          "train": {
+            "ce": 0.5806481875479221,
+            "accuracy": 0.9947916666666666,
+            "first_byte_accuracy": 0.9895833333333334,
+            "first_byte_ce": 1.0577805538972218,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.5597287106017271,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 1.0178412993748982,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 25,
+          "train": {
+            "ce": 0.5683166927968463,
+            "accuracy": 0.9895833333333334,
+            "first_byte_accuracy": 0.9791666666666666,
+            "first_byte_ce": 1.0362933079401653,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.5500987966855367,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 1.0034315983454387,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 26,
+          "train": {
+            "ce": 0.5626018404339751,
+            "accuracy": 0.96875,
+            "first_byte_accuracy": 0.9375,
+            "first_byte_ce": 1.029985249042511,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.5399327079455057,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.9850462873776754,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 27,
+          "train": {
+            "ce": 0.5425088815391064,
+            "accuracy": 0.9947916666666666,
+            "first_byte_accuracy": 0.9895833333333334,
+            "first_byte_ce": 0.9928475270668665,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.535710271447897,
+            "accuracy": 0.9583333333333334,
+            "first_byte_accuracy": 0.9166666666666666,
+            "first_byte_ce": 0.978748102982839,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 28,
+          "train": {
+            "ce": 0.532607578051587,
+            "accuracy": 0.984375,
+            "first_byte_accuracy": 0.96875,
+            "first_byte_ce": 0.9762631158034006,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.515200470884641,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.9430878361066183,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 29,
+          "train": {
+            "ce": 0.523801957257092,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.9614483962456385,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.5085580572485924,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.933103342851003,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 30,
+          "train": {
+            "ce": 0.514793590332071,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.9471844434738159,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.4993538794418176,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.9169333577156067,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 31,
+          "train": {
+            "ce": 0.5049549217025439,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.9299072027206421,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.488391454021136,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8977934320767721,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 32,
+          "train": {
+            "ce": 0.49544204864650965,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.9137050658464432,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.4811841162542502,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8854663570721945,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 33,
+          "train": {
+            "ce": 0.4870616902286808,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8993083834648132,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.4707828164100647,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8669550816218058,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 34,
+          "train": {
+            "ce": 0.4717715848237276,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8708316038052241,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.46339548627535504,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.854579488436381,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 35,
+          "train": {
+            "ce": 0.4687089004243414,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8669133434693018,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.4512451949218909,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8332596023877462,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 36,
+          "train": {
+            "ce": 0.4552439022809267,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8421649982531866,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.4416130445897579,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8162442247072855,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 37,
+          "train": {
+            "ce": 0.45696184830740094,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8477677057186762,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.434773122270902,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8037667671839396,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 38,
+          "train": {
+            "ce": 0.44438866681108874,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8244298746188482,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.4368978211035331,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8085012435913086,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 39,
+          "train": {
+            "ce": 0.4397706954429547,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8162230054537455,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.4206387692441543,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7793490688006083,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 40,
+          "train": {
+            "ce": 0.43244735182573396,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.8039493312438329,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.4237851221114397,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.785793681939443,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 41,
+          "train": {
+            "ce": 0.42499350663274527,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7905817578236262,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.4077447683860858,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.756208618481954,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 42,
+          "train": {
+            "ce": 0.40952280598382157,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7611361394325892,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.40333811442057294,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7487671772638956,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 43,
+          "train": {
+            "ce": 0.4034583911610146,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.750375454624494,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.39503588527441025,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7339102625846863,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 44,
+          "train": {
+            "ce": 0.3988314550369978,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7425946990648905,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.38554646633565426,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7164567311604818,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 45,
+          "train": {
+            "ce": 0.39225390972569585,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7304818878571192,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.3801185724635919,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7071377436319987,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 46,
+          "train": {
+            "ce": 0.3848610115237534,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7176734457413355,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.3743882967780034,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6964107751846313,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 47,
+          "train": {
+            "ce": 0.3805930847302079,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7096227804819742,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.3689604414006074,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6868692437807719,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 48,
+          "train": {
+            "ce": 0.3761869762092829,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7021740128596624,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.3634543629984061,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6770467956860861,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 49,
+          "train": {
+            "ce": 0.3748095934279263,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.7007052699724833,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.3549849713842074,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6612556576728821,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 50,
+          "train": {
+            "ce": 0.3592119460615019,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6704262991746267,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.35187356484433013,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6559872627258301,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 51,
+          "train": {
+            "ce": 0.3555755972241362,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6643089403708776,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.34419677406549454,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6417815486590067,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 52,
+          "train": {
+            "ce": 0.3486718906400104,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6515766233205795,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.34164298449953395,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6373498837153116,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 53,
+          "train": {
+            "ce": 0.344011381889383,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6426817377408346,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.3365155203888814,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.628277321656545,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 54,
+          "train": {
+            "ce": 0.34123542439192533,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6385066310564677,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.33171793818473816,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6196298599243164,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 55,
+          "train": {
+            "ce": 0.34175046409169835,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6405536184708277,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.3240788672119379,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6050177415211996,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 56,
+          "train": {
+            "ce": 0.3310056993116935,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6195911020040512,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.3192473538219929,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5963102976481119,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 57,
+          "train": {
+            "ce": 0.32482600181053084,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6081157426039377,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.315210634842515,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5890448689460754,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 58,
+          "train": {
+            "ce": 0.32187026925385,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.6029845227797827,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.30972769608100253,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.578842043876648,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 59,
+          "train": {
+            "ce": 0.31406202136228484,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5882978687683741,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.3083897531032562,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.576774795850118,
+            "bytes": 48
+          }
+        },
+        {
+          "epoch": 60,
+          "train": {
+            "ce": 0.3124112468212843,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5856000085671743,
+            "bytes": 192
+          },
+          "validation": {
+            "ce": 0.3008441726366679,
+            "accuracy": 1.0,
+            "first_byte_accuracy": 1.0,
+            "first_byte_ce": 0.5626089175542196,
+            "bytes": 48
+          }
+        }
+      ],
+      "decay_change": 0.0
+    },
+    "results": {
+      "correct": {
+        "baseline": {
+          "ce": 5.5606818199157715,
+          "accuracy": 0.0,
+          "first_byte_accuracy": 0.0,
+          "first_byte_ce": 5.5606818199157715,
+          "bytes": 48
+        },
+        "recurrent": {
+          "ce": 0.30084642581641674,
+          "accuracy": 1.0,
+          "first_byte_accuracy": 1.0,
+          "first_byte_ce": 0.5629229148228964,
+          "bytes": 48
+        }
+      },
+      "shuffled": {
+        "baseline": {
+          "ce": 5.5606818199157715,
+          "accuracy": 0.0,
+          "first_byte_accuracy": 0.0,
+          "first_byte_ce": 5.5606818199157715,
+          "bytes": 48
+        },
+        "recurrent": {
+          "ce": 0.555846027409037,
+          "accuracy": 0.8333333333333334,
+          "first_byte_accuracy": 0.6666666666666666,
+          "first_byte_ce": 1.068882902463277,
+          "bytes": 48
+        }
+      },
+      "empty": {
+        "baseline": {
+          "ce": 5.5606818199157715,
+          "accuracy": 0.0,
+          "first_byte_accuracy": 0.0,
+          "first_byte_ce": 5.5606818199157715,
+          "bytes": 48
+        },
+        "recurrent": {
+          "ce": 0.7800611269970735,
+          "accuracy": 0.625,
+          "first_byte_accuracy": 0.25,
+          "first_byte_ce": 1.5253276824951172,
+          "bytes": 48
+        }
+      },
+      "reversed_original_target": {
+        "baseline": {
+          "ce": 5.5606818199157715,
+          "accuracy": 0.0,
+          "first_byte_accuracy": 0.0,
+          "first_byte_ce": 5.5606818199157715,
+          "bytes": 48
+        },
+        "recurrent": {
+          "ce": 1.209460023790598,
+          "accuracy": 0.5,
+          "first_byte_accuracy": 0.0,
+          "first_byte_ce": 2.367525100708008,
+          "bytes": 48
+        }
+      },
+      "reversed_correct_target": {
+        "baseline": {
+          "ce": 5.5606818199157715,
+          "accuracy": 0.0,
+          "first_byte_accuracy": 0.0,
+          "first_byte_ce": 5.5606818199157715,
+          "bytes": 48
+        },
+        "recurrent": {
+          "ce": 0.3008464264372985,
+          "accuracy": 1.0,
+          "first_byte_accuracy": 1.0,
+          "first_byte_ce": 0.5629229148228964,
+          "bytes": 48
+        }
+      },
+      "both_exact_sequence_accuracy": 1.0,
+      "samples": [
+        {
+          "prompt": "Tell me first: AB",
+          "reference": "A",
+          "baseline": "",
+          "recurrent": "A"
+        },
+        {
+          "prompt": "Tell me first: AC",
+          "reference": "A",
+          "baseline": "",
+          "recurrent": "A"
+        },
+        {
+          "prompt": "Tell me first: AD",
+          "reference": "A",
+          "baseline": "",
+          "recurrent": "A"
+        },
+        {
+          "prompt": "Tell me first: BA",
+          "reference": "B",
+          "baseline": "",
+          "recurrent": "B"
+        },
+        {
+          "prompt": "Tell me first: BC",
+          "reference": "B",
+          "baseline": "",
+          "recurrent": "B"
+        }
+      ]
+    }
+  }
+}

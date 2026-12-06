@@ -1,0 +1,128 @@
+{"prompt": "Explain rain in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about rain.", "split": "train"}
+{"prompt": "Объясни, что такое дождь, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: дождь.", "split": "train"}
+{"prompt": "Explain snow in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about snow.", "split": "train"}
+{"prompt": "Объясни, что такое снег, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: снег.", "split": "train"}
+{"prompt": "Explain the Moon in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about the Moon.", "split": "train"}
+{"prompt": "Объясни, что такое Луна, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: Луна.", "split": "train"}
+{"prompt": "Explain electricity in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about electricity.", "split": "train"}
+{"prompt": "Объясни, что такое электричество, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: электричество.", "split": "train"}
+{"prompt": "Explain a bicycle in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a bicycle.", "split": "train"}
+{"prompt": "Объясни, что такое велосипед, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: велосипед.", "split": "train"}
+{"prompt": "Explain a computer in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a computer.", "split": "train"}
+{"prompt": "Объясни, что такое компьютер, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: компьютер.", "split": "train"}
+{"prompt": "Explain a river in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a river.", "split": "train"}
+{"prompt": "Объясни, что такое река, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: река.", "split": "train"}
+{"prompt": "Explain a library in two simple sentences.", "split": "val"}
+{"prompt": "Write a short factual paragraph about a library.", "split": "val"}
+{"prompt": "Объясни, что такое библиотека, простыми словами.", "split": "val"}
+{"prompt": "Напиши два коротких предложения на тему: библиотека.", "split": "val"}
+{"prompt": "Explain a garden in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a garden.", "split": "train"}
+{"prompt": "Объясни, что такое сад, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: сад.", "split": "train"}
+{"prompt": "Explain the ocean in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about the ocean.", "split": "train"}
+{"prompt": "Объясни, что такое океан, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: океан.", "split": "train"}
+{"prompt": "Explain music in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about music.", "split": "train"}
+{"prompt": "Объясни, что такое музыка, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: музыка.", "split": "train"}
+{"prompt": "Explain a mountain in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a mountain.", "split": "train"}
+{"prompt": "Объясни, что такое гора, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: гора.", "split": "train"}
+{"prompt": "Explain bread in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about bread.", "split": "train"}
+{"prompt": "Объясни, что такое хлеб, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: хлеб.", "split": "train"}
+{"prompt": "Explain a telescope in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a telescope.", "split": "train"}
+{"prompt": "Объясни, что такое телескоп, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: телескоп.", "split": "train"}
+{"prompt": "Explain a clock in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a clock.", "split": "train"}
+{"prompt": "Объясни, что такое часы, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: часы.", "split": "train"}
+{"prompt": "Explain a bridge in two simple sentences.", "split": "val"}
+{"prompt": "Write a short factual paragraph about a bridge.", "split": "val"}
+{"prompt": "Объясни, что такое мост, простыми словами.", "split": "val"}
+{"prompt": "Напиши два коротких предложения на тему: мост.", "split": "val"}
+{"prompt": "Explain a forest in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a forest.", "split": "train"}
+{"prompt": "Объясни, что такое лес, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: лес.", "split": "train"}
+{"prompt": "Explain a camera in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a camera.", "split": "train"}
+{"prompt": "Объясни, что такое камера, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: камера.", "split": "train"}
+{"prompt": "Explain a train in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a train.", "split": "train"}
+{"prompt": "Объясни, что такое поезд, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: поезд.", "split": "train"}
+{"prompt": "Explain a rainbow in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a rainbow.", "split": "train"}
+{"prompt": "Объясни, что такое радуга, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: радуга.", "split": "train"}
+{"prompt": "Explain a seed in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a seed.", "split": "train"}
+{"prompt": "Объясни, что такое семя, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: семя.", "split": "train"}
+{"prompt": "Explain a battery in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a battery.", "split": "train"}
+{"prompt": "Объясни, что такое батарея, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: батарея.", "split": "train"}
+{"prompt": "Explain a magnet in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a magnet.", "split": "train"}
+{"prompt": "Объясни, что такое магнит, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: магнит.", "split": "train"}
+{"prompt": "Explain a pencil in two simple sentences.", "split": "val"}
+{"prompt": "Write a short factual paragraph about a pencil.", "split": "val"}
+{"prompt": "Объясни, что такое карандаш, простыми словами.", "split": "val"}
+{"prompt": "Напиши два коротких предложения на тему: карандаш.", "split": "val"}
+{"prompt": "Explain a radio in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a radio.", "split": "train"}
+{"prompt": "Объясни, что такое радио, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: радио.", "split": "train"}
+{"prompt": "Explain a map in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a map.", "split": "train"}
+{"prompt": "Объясни, что такое карта, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: карта.", "split": "train"}
+{"prompt": "Explain a mirror in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a mirror.", "split": "train"}
+{"prompt": "Объясни, что такое зеркало, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: зеркало.", "split": "train"}
+{"prompt": "Explain a cloud in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a cloud.", "split": "train"}
+{"prompt": "Объясни, что такое облако, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: облако.", "split": "train"}
+{"prompt": "Explain a book in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a book.", "split": "train"}
+{"prompt": "Объясни, что такое книга, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: книга.", "split": "train"}
+{"prompt": "Explain a candle in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a candle.", "split": "train"}
+{"prompt": "Объясни, что такое свеча, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: свеча.", "split": "train"}
+{"prompt": "Explain a compass in two simple sentences.", "split": "train"}
+{"prompt": "Write a short factual paragraph about a compass.", "split": "train"}
+{"prompt": "Объясни, что такое компас, простыми словами.", "split": "train"}
+{"prompt": "Напиши два коротких предложения на тему: компас.", "split": "train"}
+{"prompt": "Explain a window in two simple sentences.", "split": "val"}
+{"prompt": "Write a short factual paragraph about a window.", "split": "val"}
+{"prompt": "Объясни, что такое окно, простыми словами.", "split": "val"}
+{"prompt": "Напиши два коротких предложения на тему: окно.", "split": "val"}

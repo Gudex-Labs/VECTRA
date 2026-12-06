@@ -1,0 +1,16 @@
+test_answer_boundary (test_context_memory.ContextMemoryTests.test_answer_boundary) ... ok
+test_checkpoint (test_context_memory.ContextMemoryTests.test_checkpoint) ... ok
+test_features (test_context_memory.ContextMemoryTests.test_features) ... ok
+test_local_update (test_context_memory.ContextMemoryTests.test_local_update) ... ok
+test_probe_heldout (test_context_memory.ContextMemoryTests.test_probe_heldout) ... Cache 32/96
+Cache 64/96
+Cache 96/96
+ok
+test_validation_readonly (test_context_memory.ContextMemoryTests.test_validation_readonly) ... ok
+test_zero_readout (test_context_memory.ContextMemoryTests.test_zero_readout) ... ok
+test_sdk_checkpoint_roundtrip (test_context_memory.SDKContextTests.test_sdk_checkpoint_roundtrip) ... skipped 'Original SDK not installed'
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.664s
+
+OK (skipped=1)

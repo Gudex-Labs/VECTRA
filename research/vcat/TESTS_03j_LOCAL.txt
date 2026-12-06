@@ -1,0 +1,109 @@
+test_answer_boundary (test_context_memory.ContextMemoryTests.test_answer_boundary) ... ok
+test_checkpoint (test_context_memory.ContextMemoryTests.test_checkpoint) ... ok
+test_features (test_context_memory.ContextMemoryTests.test_features) ... ok
+test_local_update (test_context_memory.ContextMemoryTests.test_local_update) ... ok
+test_probe_heldout (test_context_memory.ContextMemoryTests.test_probe_heldout) ... Cache 32/96
+Cache 64/96
+Cache 96/96
+ok
+test_validation_readonly (test_context_memory.ContextMemoryTests.test_validation_readonly) ... ok
+test_zero_readout (test_context_memory.ContextMemoryTests.test_zero_readout) ... ok
+test_sdk_checkpoint_roundtrip (test_context_memory.SDKContextTests.test_sdk_checkpoint_roundtrip) ... skipped 'Original SDK not installed'
+test_balanced_first_byte_and_eos (test_context_probe.ContextProbeTests.test_balanced_first_byte_and_eos) ... ok
+test_fixed_dataset (test_context_probe.ContextProbeTests.test_fixed_dataset) ... ok
+test_multistep_math (test_fast.PackedTests.test_multistep_math) ... ok
+test_nonfinite_rejected (test_fast.PackedTests.test_nonfinite_rejected) ... ok
+test_unsupported_rejected (test_fast.PackedTests.test_unsupported_rejected) ... ok
+test_validation_no_updates (test_fast.PackedTests.test_validation_no_updates) ... ok
+test_cpu (test_fast.SDKParity.test_cpu) ... skipped 'Original SDK not installed'
+test_cuda (test_fast.SDKParity.test_cuda) ... skipped 'Original SDK not installed'
+test_audit (test_grounding.GroundingTests.test_audit) ... ok
+test_batched_generation_parity (test_grounding.GroundingTests.test_batched_generation_parity) ... ok
+test_features (test_grounding.GroundingTests.test_features) ... ok
+test_fit_train_only (test_grounding.GroundingTests.test_fit_train_only) ... ok
+test_original_feature (test_grounding.GroundingTests.test_original_feature) ... ok
+test_recache (test_grounding.GroundingTests.test_recache) ... ok
+test_checkpoint (test_language_units.UnitTests.test_checkpoint) ... ok
+test_compression (test_language_units.UnitTests.test_compression) ... ok
+test_dataset (test_language_units.UnitTests.test_dataset) ... ok
+test_mask_and_readonly (test_language_units.UnitTests.test_mask_and_readonly) ... ok
+test_no_cross_boundary (test_language_units.UnitTests.test_no_cross_boundary) ... ok
+test_roundtrip (test_language_units.UnitTests.test_roundtrip) ... ok
+test_sdk (test_language_units.UnitTests.test_sdk) ... skipped 'SDK not installed'
+test_variable_vocabulary (test_language_units.UnitTests.test_variable_vocabulary) ... ok
+test_cache_budget (test_local_decoder.LocalDecoderTests.test_cache_budget) ... ok
+test_causal_cache_and_frozen_core (test_local_decoder.LocalDecoderTests.test_causal_cache_and_frozen_core) ... Cache 1/1 | 3/3 targets
+ok
+test_checkpoint (test_local_decoder.LocalDecoderTests.test_checkpoint) ... ok
+test_generation_baseline (test_local_decoder.LocalDecoderTests.test_generation_baseline) ... ok
+test_gradient (test_local_decoder.LocalDecoderTests.test_gradient) ... ok
+test_learns (test_local_decoder.LocalDecoderTests.test_learns) ... ok
+test_readonly (test_local_decoder.LocalDecoderTests.test_readonly) ... Cache 1/1 | 2/2 targets
+ok
+test_dataset (test_native_cpu.Corpus03Tests.test_dataset) ... ok
+test_all_active (test_native_cpu.NativeTests.test_all_active) ... ok
+test_device_rejected (test_native_cpu.NativeTests.test_device_rejected) ... ok
+test_invalid_layout (test_native_cpu.NativeTests.test_invalid_layout) ... ok
+test_matched_epoch (test_native_cpu.NativeTests.test_matched_epoch) ... ok
+test_multistep (test_native_cpu.NativeTests.test_multistep) ... ok
+test_readonly (test_native_cpu.NativeTests.test_readonly) ... ok
+test_sdk_checkpoint (test_native_cpu.NativeTests.test_sdk_checkpoint) ... skipped 'Original SDK not installed'
+test_cpu_rejected (test_native_cuda.CUDAContract.test_cpu_rejected) ... ok
+test_invalid_layout (test_native_cuda.CUDAParity.test_invalid_layout) ... skipped 'CUDA and native DLL required'
+test_matched_epoch_and_partial_batch (test_native_cuda.CUDAParity.test_matched_epoch_and_partial_batch) ... skipped 'CUDA and native DLL required'
+test_multistep_reference (test_native_cuda.CUDAParity.test_multistep_reference) ... skipped 'CUDA and native DLL required'
+test_nonfinite_rejected (test_native_cuda.CUDAParity.test_nonfinite_rejected) ... skipped 'CUDA and native DLL required'
+test_readonly_all_active (test_native_cuda.CUDAParity.test_readonly_all_active) ... skipped 'CUDA and native DLL required'
+test_sdk_roundtrip (test_native_cuda.CUDAParity.test_sdk_roundtrip) ... skipped 'CUDA and native DLL required'
+test_stable_route_tie (test_native_cuda.CUDAParity.test_stable_route_tie) ... skipped 'CUDA and native DLL required'
+test_forward_eligibility (test_recurrent_credit.RecurrentTests.test_forward_eligibility) ... ok
+test_full_local_credit (test_recurrent_credit.RecurrentTests.test_full_local_credit) ... ok
+test_nonfinite (test_recurrent_credit.RecurrentTests.test_nonfinite) ... ok
+test_order_and_padding (test_recurrent_credit.RecurrentTests.test_order_and_padding) ... ok
+test_order_probe (test_recurrent_credit.RecurrentTests.test_order_probe) ... ok
+test_roundtrip (test_recurrent_credit.RecurrentTests.test_roundtrip) ... ok
+test_validation_readonly (test_recurrent_credit.RecurrentTests.test_validation_readonly) ... ok
+test_sdk_roundtrip (test_recurrent_credit.SDKRecurrentTests.test_sdk_roundtrip) ... skipped 'Original SDK not installed'
+test_command_fails_and_logs (test_run_stage.RunnerTests.test_command_fails_and_logs) ... > /opt/pyvenv/bin/python -c "print(\"test failure\",flush=True);raise SystemExit(7)"
+test failure
+ok
+test_plan_new_base (test_run_stage.RunnerTests.test_plan_new_base) ... ok
+test_plan_reuses_base (test_run_stage.RunnerTests.test_plan_reuses_base) ... ok
+test_generation_batch (test_stable_grounding.StableTests.test_generation_batch) ... ok
+test_group_weights (test_stable_grounding.StableTests.test_group_weights) ... ok
+test_idf_control (test_stable_grounding.StableTests.test_idf_control) ... ok
+test_no_core (test_stable_grounding.StableTests.test_no_core) ... ok
+test_plan (test_stable_grounding.StableTests.test_plan) ... ok
+test_probes_disjoint (test_stable_grounding.StableTests.test_probes_disjoint) ... ok
+test_stable_features (test_stable_grounding.StableTests.test_stable_features) ... ok
+test_train_only (test_stable_grounding.StableTests.test_train_only) ... ok
+test_sdk_initialization (test_trace_core.SDKTraceTests.test_sdk_initialization) ... skipped 'Original SDK unavailable'
+test_checkpoint (test_trace_core.TraceTests.test_checkpoint) ... ok
+test_embedding_credit_single_layer (test_trace_core.TraceTests.test_embedding_credit_single_layer) ... ok
+test_frozen_and_training (test_trace_core.TraceTests.test_frozen_and_training) ... ok
+test_generation_and_readonly (test_trace_core.TraceTests.test_generation_and_readonly) ... ok
+test_local_derivative (test_trace_core.TraceTests.test_local_derivative) ... ok
+test_modes_parameter_count (test_trace_core.TraceTests.test_modes_parameter_count) ... ok
+test_nonfinite (test_trace_core.TraceTests.test_nonfinite) ... ok
+test_padding_no_state_change (test_trace_core.TraceTests.test_padding_no_state_change) ... ok
+test_prefix_freeze (test_trace_core.TraceTests.test_prefix_freeze) ... ok
+test_prompt_credit (test_trace_core.TraceTests.test_prompt_credit) ... ok
+test_alignment_unicode (test_vcat.VCATTests.test_alignment_unicode) ... ok
+test_batch_masks (test_vcat.VCATTests.test_batch_masks) ... ok
+test_byte_map_roundtrip (test_vcat.VCATTests.test_byte_map_roundtrip) ... ok
+test_disjoint_prompts (test_vcat.VCATTests.test_disjoint_prompts) ... ok
+test_head_mixing (test_vcat.VCATTests.test_head_mixing) ... ok
+test_no_false_eos (test_vcat.VCATTests.test_no_false_eos) ... ok
+test_project (test_vcat.VCATTests.test_project) ... ok
+test_dataset (test_vcat03.PreviewTests.test_dataset) ... ok
+test_duration (test_vcat03.PreviewTests.test_duration) ... ok
+test_monitor (test_vcat03.PreviewTests.test_monitor) ... ok
+test_progress_matches_answer_bytes (test_vcat03.PreviewTests.test_progress_matches_answer_bytes) ... ok
+test_sparse_cpu (test_vcat03.PreviewTests.test_sparse_cpu) ... ok
+test_sparse_cuda (test_vcat03.PreviewTests.test_sparse_cuda) ... skipped 'CUDA unavailable'
+
+----------------------------------------------------------------------
+Ran 96 tests in 2.549s
+
+OK (skipped=15)
+128 prompts, split by topic: /tmp/tmpynn4dlsh/p.jsonl

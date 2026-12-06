@@ -1,0 +1,171 @@
+{
+  "byte": {
+    "fixture": true,
+    "profile": "debug",
+    "vocab": 260,
+    "params": 9704,
+    "train_targets": 71789,
+    "train_reference_bytes": 71789,
+    "best_epoch": 2,
+    "history": [
+      {
+        "epoch": 1,
+        "train": {
+          "ce": 2.02235503767786,
+          "bits_per_byte": 2.917641583774661,
+          "accuracy": 0.393862569474432,
+          "first_token_accuracy": 0.9910394265232975,
+          "tokens": 71789,
+          "reference_bytes_with_eos": 71789,
+          "seconds": 7.792722789999971,
+          "bytes_per_second": 9212.312812169246
+        },
+        "validation": {
+          "ce": 1.8511621398020268,
+          "bits_per_byte": 2.6706624389737863,
+          "accuracy": 0.3567787971457696,
+          "first_token_accuracy": 0.9916666666666667,
+          "tokens": 14715,
+          "reference_bytes_with_eos": 14715,
+          "seconds": 0.6768924719999632,
+          "bytes_per_second": 21739.051043842603
+        }
+      },
+      {
+        "epoch": 2,
+        "train": {
+          "ce": 1.749898614803433,
+          "bits_per_byte": 2.5245700536353795,
+          "accuracy": 0.4058560503698338,
+          "first_token_accuracy": 0.985663082437276,
+          "tokens": 71789,
+          "reference_bytes_with_eos": 71789,
+          "seconds": 7.848188943999048,
+          "bytes_per_second": 9147.205872877454
+        },
+        "validation": {
+          "ce": 1.8264528226392167,
+          "bits_per_byte": 2.6350144296392477,
+          "accuracy": 0.40890248046211347,
+          "first_token_accuracy": 0.9916666666666667,
+          "tokens": 14715,
+          "reference_bytes_with_eos": 14715,
+          "seconds": 0.678526095000052,
+          "bytes_per_second": 21686.711990050837
+        }
+      }
+    ],
+    "validation": {
+      "correct": {
+        "ce": 1.8264528226392167,
+        "bits_per_byte": 2.6350144296392477,
+        "accuracy": 0.40890248046211347,
+        "first_token_accuracy": 0.9916666666666667,
+        "tokens": 14715,
+        "reference_bytes_with_eos": 14715,
+        "seconds": 0.7027828430000227,
+        "bytes_per_second": 20938.189010398943
+      },
+      "shuffled": {
+        "ce": 1.8264988603610248,
+        "bits_per_byte": 2.635080848032194,
+        "accuracy": 0.40890248046211347,
+        "first_token_accuracy": 0.9916666666666667,
+        "tokens": 14715,
+        "reference_bytes_with_eos": 14715,
+        "seconds": 0.7066661410008237,
+        "bytes_per_second": 20823.128697180426
+      },
+      "conditioning_gap_bpb": 6.641839294641017e-05,
+      "exact_match": 0.0,
+      "eos_rate": 0.0
+    }
+  },
+  "bpe_context": {
+    "fixture": true,
+    "profile": "debug",
+    "vocab": 768,
+    "params": 223112,
+    "train_targets": 20647,
+    "train_reference_bytes": 71789,
+    "best_epoch": 2,
+    "history": [
+      {
+        "epoch": 1,
+        "train": {
+          "ce": 5.1725021728328935,
+          "bits_per_byte": 2.1462201834110184,
+          "accuracy": 0.23950210684360923,
+          "first_token_accuracy": 0.0,
+          "tokens": 20647,
+          "reference_bytes_with_eos": 71789,
+          "seconds": 3.3146947820005153,
+          "bytes_per_second": 21657.80101076855
+        },
+        "validation": {
+          "ce": 4.82363012147042,
+          "bits_per_byte": 2.0179523818202236,
+          "accuracy": 0.250996015936255,
+          "first_token_accuracy": 0.0,
+          "tokens": 4267,
+          "reference_bytes_with_eos": 14715,
+          "seconds": 0.25881837499946414,
+          "bytes_per_second": 56854.541336296024
+        }
+      },
+      {
+        "epoch": 2,
+        "train": {
+          "ce": 4.720640592041772,
+          "bits_per_byte": 1.9587297943502877,
+          "accuracy": 0.24754201578921878,
+          "first_token_accuracy": 0.0,
+          "tokens": 20647,
+          "reference_bytes_with_eos": 71789,
+          "seconds": 3.216719314999864,
+          "bytes_per_second": 22317.458556374862
+        },
+        "validation": {
+          "ce": 4.616476081023597,
+          "bits_per_byte": 1.931290059296224,
+          "accuracy": 0.25263651277243965,
+          "first_token_accuracy": 0.0,
+          "tokens": 4267,
+          "reference_bytes_with_eos": 14715,
+          "seconds": 0.26004656099939893,
+          "bytes_per_second": 56586.02037822762
+        }
+      }
+    ],
+    "validation": {
+      "correct": {
+        "ce": 4.616476081023597,
+        "bits_per_byte": 1.931290059296224,
+        "accuracy": 0.25263651277243965,
+        "first_token_accuracy": 0.0,
+        "tokens": 4267,
+        "reference_bytes_with_eos": 14715,
+        "seconds": 0.26515597899924614,
+        "bytes_per_second": 55495.637154920936
+      },
+      "shuffled": {
+        "ce": 4.624146839636521,
+        "bits_per_byte": 1.9344991000442735,
+        "accuracy": 0.25193344269978907,
+        "first_token_accuracy": 0.0,
+        "tokens": 4267,
+        "reference_bytes_with_eos": 14715,
+        "seconds": 0.2772786900004576,
+        "bytes_per_second": 53069.350551157455
+      },
+      "conditioning_gap_bpb": 0.0032090407480493965,
+      "exact_match": 0.0,
+      "eos_rate": 0.008333333333333333
+    }
+  },
+  "bpe_only_partial": {
+    "status": "one epoch logged; second run interrupted by execution limit; no final report",
+    "epoch1_train_bytes_per_second": 32254,
+    "epoch1_validation_bpb": 2.0273
+  }
+}

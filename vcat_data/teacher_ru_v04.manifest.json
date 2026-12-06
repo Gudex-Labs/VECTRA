@@ -1,0 +1,11 @@
+{
+  "records": 758,
+  "splits": {
+    "train": 558,
+    "val": 120,
+    "test": 80
+  },
+  "sha256": "fb29243fe518b95d3c6b0b74d93a004227e2b5212ecc77094b86b844b3c38748",
+  "source": "278 previous rows + 480 authored/template paraphrases for 80 facts; test paraphrases share answer/topic with train; not unseen knowledge.",
+  "tokenizer_train_only": true
+}

@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.21)
+# Pascal GTX 1050 Ti: compile real sm_61 code using CUDA Toolkit 11.8 or 12.x.
+if(NOT DEFINED CMAKE_CUDA_ARCHITECTURES)
+  set(CMAKE_CUDA_ARCHITECTURES 61 CACHE STRING "CUDA architectures")
+endif()
+project(vcat_native_cuda LANGUAGES CXX CUDA)
+if(CMAKE_CUDA_COMPILER_VERSION VERSION_GREATER_EQUAL "13.0")
+  message(FATAL_ERROR "Pascal sm_61 needs CUDA Toolkit 12.9 or earlier")
+endif()
+add_library(vcat_native_cuda SHARED kernel.cu)
+set_target_properties(vcat_native_cuda PROPERTIES CUDA_STANDARD 17 CUDA_STANDARD_REQUIRED ON CUDA_RUNTIME_LIBRARY Static)
+target_compile_options(vcat_native_cuda PRIVATE $<$<COMPILE_LANGUAGE:CUDA>:--fmad=false>)

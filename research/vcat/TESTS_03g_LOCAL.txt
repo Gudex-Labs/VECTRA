@@ -1,0 +1,19 @@
+test_cache_budget (test_local_decoder.LocalDecoderTests.test_cache_budget) ... ok
+test_causal_cache_and_frozen_core (test_local_decoder.LocalDecoderTests.test_causal_cache_and_frozen_core) ... Cache 1/1 | 3/3 targets
+ok
+test_checkpoint (test_local_decoder.LocalDecoderTests.test_checkpoint) ... ok
+test_generation_baseline (test_local_decoder.LocalDecoderTests.test_generation_baseline) ... ok
+test_gradient (test_local_decoder.LocalDecoderTests.test_gradient) ... ok
+test_learns (test_local_decoder.LocalDecoderTests.test_learns) ... ok
+test_readonly (test_local_decoder.LocalDecoderTests.test_readonly) ... Cache 1/1 | 2/2 targets
+ok
+test_command_fails_and_logs (test_run_stage.RunnerTests.test_command_fails_and_logs) ... > /opt/pyvenv/bin/python -c "print(\"test failure\",flush=True);raise SystemExit(7)"
+test failure
+ok
+test_plan_new_base (test_run_stage.RunnerTests.test_plan_new_base) ... ok
+test_plan_reuses_base (test_run_stage.RunnerTests.test_plan_reuses_base) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.961s
+
+OK
